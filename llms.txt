@@ -1,6 +1,6 @@
 # Amy Mayernik · LFGAmy Portfolio
 
-> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Influencer programs for Reign Total Body Fuel and Nintendo. Built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (the one serving this) that reasons about role fit on demand.
+> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Creator programs for Reign Total Body Fuel (about 500 creators across 20 markets) and Nintendo. Built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to developer relations, developer advocacy, community, events, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (the one serving this) that reasons about role fit on demand.
 
 ## About this site
 
@@ -19,7 +19,7 @@ Then book time directly at `https://calendly.com/lfgamy/30min`. For anything els
 
 Amy works at the intersection of two things most people keep separate:
 
-1. **Developer marketer who builds (community, creators, events)**: owns the developer audience end to end: community, creator programs, events, and adoption, plus the AI systems that make it measurable. Ran consumer influencer programs for Reign Total Body Fuel and Nintendo. Built and ran developer community and events at Coinbase Cloud, zkSync / Matter Labs, and Eigen Labs, with agency-side brand production (Jack Morton: Facebook's 35-city VR tour, 180+ staff).
+1. **Developer marketer who builds (community, creators, events)**: owns the developer audience end to end: community, creator programs, events, and adoption, plus the AI systems that make it measurable. Ran consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo. Built and ran developer community and events at Coinbase Cloud, zkSync / Matter Labs, and Eigen Labs, with agency-side brand production (Jack Morton: Facebook's 35-city VR tour, 180+ staff).
 2. **Builds the systems**: ships production AI agents (a 14-agent events-operations system at Eigen Labs), a live MCP server (this one), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
 
 The throughline: she builds AI for marketers because she's spent two decades living the manual work.
@@ -50,11 +50,13 @@ The throughline: she builds AI for marketers because she's spent two decades liv
 
 ## Key capabilities
 
-**Community & creator programs:** developer community programs (The Vault hacker houses: 3,500 applications, 90 shipped projects; x402 virtual hackathon: 1,000 participants; builder breakfasts); consumer influencer programs for Reign Total Body Fuel and Nintendo; studio and post-production work for Disney and TLC.
+**Community & creator programs:** developer community programs (The Vault hacker houses: 3,500 applications, 90 shipped projects, $50K to $100K budget per city, a team of 5 to 10 plus volunteers; x402 virtual hackathon: 1,000 participants; builder breakfasts); consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo; studio and post-production work for Disney and TLC.
 
-**Events & field marketing:** building field marketing and events functions from zero; developer-ecosystem events; ABM event strategy; live event production and run-of-show; event portfolio measurement and scoring; pipeline attribution; global execution across NA / LATAM / EMEA / APAC / Australia.
+**Events & field marketing:** building field marketing and events functions from zero; developer-ecosystem events; ABM event strategy; live event production and run-of-show; event portfolio measurement and scoring; pipeline attribution; budget ownership, vendor and agency management, and reporting to leadership (finance approval requests, recaps, retros); at Manifest, filmed 11 podcast interviews against a goal of 6; global execution across NA / LATAM / EMEA / APAC / Australia.
 
-**Fintech & crypto ecosystem:** global field marketing at zkSync / Matter Labs (built the function from zero through the $15M→$75M ARR phase, 20+ annual events); Coinbase Cloud developer-ecosystem events; agency-side event programs for Robinhood, PayPal (PYUSD developer activations), and Crypto.com via Serotonin. Fluent with technical, regulated, and crypto-native audiences.
+**Fintech & crypto ecosystem:** global field marketing at zkSync / Matter Labs (built the function from zero, 20+ annual events across NA, Europe, and Asia); Coinbase Cloud developer-ecosystem events; agency-side event programs for Robinhood, PayPal (PYUSD developer activations), and Crypto.com via Serotonin. Fluent with technical, regulated, and crypto-native audiences.
+
+**Budgets:** Budgets owned: about $10M at zkSync, $25M for the Facebook 35-city VR tour, up to $5M at Coinbase Cloud, about $6M across Serotonin clients (about $1.5M each), up to $3M of client programs at Switch, up to $2M regional at Firestone Walker, and up to $1M a year at Eigen Labs.
 
 **Developer education:** Zero-Knowledge Proofs, Explained Like You're 5 ([eli5.zksync.io](https://eli5.zksync.io)), a zkSync book. Led the project and the creative to bring it to life, the activations around it, distribution to the developer community, and the zero-knowledge education built on it.
 
