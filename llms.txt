@@ -38,7 +38,7 @@ The throughline: she builds AI for marketers because she's spent two decades liv
 
 **Name:** Amy Mayernik
 **Identity:** Developer marketer who builds. Builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them
-**Status:** Available: open to full-time and fractional/contract roles (as of October 2026)
+**Status:** Available: open to full-time roles (as of November 2026)
 **Most recently:** Head of Field Marketing & Events at Eigen Labs (AI + developer infrastructure, through July 2026)
 **Building:** Dott, the AI-native Event Portfolio Intelligence System for community and field teams at AI and dev-infra companies (Plan, Forecast, Prove, Score). NoteCrush, its meeting intelligence, is live on the Zoom App Marketplace.
 **Certifications:** Agent Engineering, Marketing Engineering (Profound) · AI Capabilities & Limitations, AI Fluency, Intro to Agent Skills, Intro to Subagents (Anthropic Academy)
