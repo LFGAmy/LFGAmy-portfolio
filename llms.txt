@@ -1,6 +1,6 @@
 # Amy Mayernik · LFGAmy Portfolio
 
-> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Creator programs for Reign Total Body Fuel (about 500 creators across 20 markets) and Nintendo. Built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to developer relations, developer advocacy, community, events, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (the one serving this) that reasons about role fit on demand.
+> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Creator programs for Reign Total Body Fuel (about 500 creators across 20 markets) and Nintendo. Built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (the one serving this) that reasons about role fit on demand.
 
 ## About this site
 
@@ -22,7 +22,7 @@ Amy works at the intersection of two things most people keep separate:
 1. **Developer marketer who builds (community, creators, events)**: owns the developer audience end to end: community, creator programs, events, and adoption, plus the AI systems that make it measurable. Ran consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo. Built and ran developer community and events at Coinbase Cloud, zkSync / Matter Labs, and Eigen Labs, with agency-side brand production (Jack Morton: Facebook's 35-city VR tour, 180+ staff).
 2. **Builds the systems**: ships production AI agents (a 14-agent events-operations system at Eigen Labs), a live MCP server (this one), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
 
-The throughline: she builds AI for marketers because she's spent two decades living the manual work.
+The throughline: she builds AI for event and community teams because she has done the manual version of that work herself.
 
 ## Site structure
 
@@ -52,7 +52,7 @@ The throughline: she builds AI for marketers because she's spent two decades liv
 
 **Community & creator programs:** developer community programs (The Vault hacker houses: 3,500 applications, 90 shipped projects, $50K to $100K budget per city, a team of 5 to 10 plus volunteers; x402 virtual hackathon: 1,000 participants; builder breakfasts); consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo; studio and post-production work for Disney and TLC.
 
-**Events & field marketing:** building field marketing and events functions from zero; developer-ecosystem events; ABM event strategy; live event production and run-of-show; event portfolio measurement and scoring; pipeline attribution; budget ownership, vendor and agency management, and reporting to leadership (finance approval requests, recaps, retros); at Manifest, filmed 11 podcast interviews against a goal of 6; global execution across NA / LATAM / EMEA / APAC / Australia.
+**Events & field marketing:** building field marketing and events functions from zero, multiple times, most recently at zkSync and Eigen Labs; Coinbase's $1M Paris Blockchain Week program owned end to end (sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up, a 50-person executive dinner); Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 in person, about 500 on the livestream); a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour; event teams of 5 to 10 plus agencies and vendors; Tier 1 conference sponsorships, owned customer events, engineering leader dinners and roundtables; developer-ecosystem events; ABM event strategy; live event production and run-of-show; event portfolio measurement and scoring; pipeline attribution; budget ownership, vendor and agency management, and reporting to leadership (finance approval requests, recaps, retros); at Manifest, filmed 11 podcast interviews against a goal of 6; global execution across NA / LATAM / EMEA / APAC / Australia.
 
 **Fintech & crypto ecosystem:** global field marketing at zkSync / Matter Labs (built the function from zero, 20+ annual events across NA, Europe, and Asia); Coinbase Cloud developer-ecosystem events; agency-side event programs for Robinhood, PayPal (PYUSD developer activations), and Crypto.com via Serotonin. Fluent with technical, regulated, and crypto-native audiences.
 
@@ -63,6 +63,8 @@ The throughline: she builds AI for marketers because she's spent two decades liv
 **AI & agentic marketing operations / AI enablement:** building AI agents and the systems around them into how a marketing or GTM team works and driving adoption; shipping production AI agents and agentic systems; MCP servers (remote, end to end: tool, resource, and prompt design, JSON-RPC over HTTP, deployment and domain wiring); prompt and skill libraries managed in version control with evals; LLM workflows (Opus / Sonnet / Haiku); marketing and workflow automation; instrumenting adoption and impact; coaching non-technical operators to self-sufficiency; documentation-first operating model.
 
 **Marketing operations:** structured intake and request routing; purpose-built databases per program type; templated artifacts (briefs, forecasts, run-of-shows, recaps); attribution and reporting infrastructure; workflow automation across the GTM stack; process design that survives turnover.
+
+**Tools:** HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
 
 ## How to use this content
 

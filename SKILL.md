@@ -1,8 +1,8 @@
 ---
 name: amy-mayernik
-description: Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Founder of Dott, an Event Portfolio Intelligence System. Open to developer relations, developer advocacy, community, events, developer marketing, and creator program roles at AI and developer tool companies.
+description: Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies.
 type: profile
-status: available, full-time or fractional/contract
+status: available, full-time
 role-fit: [developer-community, community-management, community-and-events-programs, head-of-events, developer-marketing, creator-and-influencer-programs]
 stage-fit: [series-a, series-b, series-c, pre-ipo]
 verticals: [developer-infrastructure, ai, b2b-saas, fintech, web3, enterprise-tech]
@@ -14,7 +14,7 @@ github: https://github.com/LFGAmy
 
 # Amy Mayernik: Developer marketer who builds
 
-> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I created The Vault hacker houses (3,500 applications, 90 shipped projects), ran the x402 virtual hackathon (1,000 participants), ran consumer influencer programs for Reign Total Body Fuel and Nintendo, and built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. I ship the systems too: production AI agents and a live MCP server (the one serving this). Founder of Dott, an Event Portfolio Intelligence System. **Open to developer relations, developer advocacy, community, events, developer marketing, and creator program roles at AI and developer tool companies.** Reach me at collab@lfgamy.com.
+> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I created The Vault hacker houses (3,500 applications, 90 shipped projects), ran the x402 virtual hackathon (1,000 participants), ran consumer influencer programs for Reign Total Body Fuel and Nintendo, and built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. I ship the systems too: production AI agents and a live MCP server (the one serving this). Founder of Dott, an Event Portfolio Intelligence System. **Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies.** Reach me at collab@lfgamy.com.
 
 ## What I do
 
@@ -47,6 +47,20 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 **Major conference programs and community:** Builder breakfasts in 9 cities around the industry's biggest conferences (Denver, Mumbai, SF, NY, Cannes, Seoul, Singapore, Buenos Aires, Dubai), plus co-sponsored hackathons in Cannes, Seoul, and Singapore. Community meetups timed to product launches and launch weeks. Supported developer advocate and ambassador communities: zkStars at zkSync and Eigen Devs at Eigen Labs.
 
+## Proof, in short lines
+
+- Built zkSync's global events function from zero: 20+ events a year across North America, Europe and Asia.
+- Built event functions from zero multiple times, most recently at zkSync and Eigen Labs.
+- Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
+- Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
+- Led a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour.
+- Built and led event teams of 5 to 10 plus agencies and vendors.
+- Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
+- Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.
+- Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
+- Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
+- Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
+
 ## How I work
 
 **Five things I build into every function, each one makes the next stronger:**
@@ -77,7 +91,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 ## If you're hiring
 
-**I'm available now,** open to full-time roles and fractional or contract engagements. The lanes that fit, in order:
+**I'm available now,** open to full-time roles. The lanes that fit, in order:
 
 1. **Community and developer community.** Owning the builder audience end to end: programs, channels, content, and adoption, with the credibility to sit with builders as a peer.
 2. **Events programs.** Hacker houses, hackathons, builder meetups, conferences, and Head of Events roles.
