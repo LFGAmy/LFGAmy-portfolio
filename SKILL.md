@@ -37,7 +37,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 **In-house roles:** Dott (founder, current), Eigen Labs (Head of Field Marketing & Events, through July 2026: The Vault hacker houses on $50K to $100K per city with a team of 5 to 10 plus volunteers, finance requests, recaps, and retros for leadership), zkSync / Matter Labs (Global Head of Field Marketing & GTM Programs, built the global event function from zero, 20+ annual events across NA / Europe / Asia), Coinbase Cloud (Global Field Marketing Manager, Developer Ecosystem), Switch (Senior Field Marketing Manager at a full-service creative agency and production house, where I led B2B and B2C campaigns).
 
-**Agency-side work** at world-renowned shops: Jack Morton Worldwide (Director of Experiential Marketing, led both the Facebook Oculus VR Tour and the Facebook Community Boost Tour, 180-person field team), On-Board Entertainment, A2 Squared, Motive Worldwide, Serotonin (Events Director, Robinhood, PayPal PYUSD developer activations, Crypto.com), and others.
+**Agency-side work** at world-renowned shops: Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team), On-Board Entertainment (the Facebook Community Boost Tour), A2 Squared, Motive Worldwide, Serotonin (Events Director, Robinhood, PayPal PYUSD developer activations, Crypto.com), and others.
 
 **Brand work** across categories: Oracle (Java Developer Campaign), Nintendo, Disney, PepsiCo (Mountain Dew Kickstart, 4-year, 50-state launch), North Face (Alex Honnold Speaker Series), Monster, White Claw, Firestone Walker (805 Beer launch), Reign Total Body Fuel, NBC Sports, Arizona Coyotes (NHL), and more.
 
@@ -54,6 +54,10 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 - Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
 - Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
 - Led a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour.
+- ETHDubai 2025 (Eigen Labs), from my retro: 40+ customer meetings, 14 DQLs, 15+ leads captured, 40+ ecosystem partners engaged.
+- ETHDenver 2023 (zkSync), from my retro: 145 leadership and BD meetings, and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck.
+- Mainnet and SmartCon NYC 2022 (zkSync): two side events with 2,128 registered and 1,357 attended, planned in one month. A Sweet Treat with zkSync, where we launched the Zeek mascot, drew 1,455 registrations against a goal of 300.
+- Photos and recap films from these programs: [lfgamy.com/field-marketing](https://lfgamy.com/field-marketing/).
 - Built and led event teams of 5 to 10 plus agencies and vendors.
 - Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
 - Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.

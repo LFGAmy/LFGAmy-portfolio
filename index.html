@@ -3541,6 +3541,7 @@
     <div class="nav-group">
       <div class="nav-group-title">⭐ My work</div>
       <ul>
+        <li><a href="/field-marketing/">Field marketing &amp; events <span style="font-size:.85em;opacity:.7">↗</span></a></li>
         <li><a data-page="vault">The Vault</a></li>
         <li><a data-page="system">What I'm building for you</a></li>
       </ul>
@@ -4329,7 +4330,7 @@
 
       <div class="village-moments">
         <div class="moment"><span class="moment-emoji">🎨</span>Painting the Berlin Wall together</div>
-        <div class="moment"><span class="moment-emoji">⚽</span>Soccer tournament in Berlin</div>
+        <div class="moment"><span class="moment-emoji">⚽</span>Soccer tournament in Buenos Aires</div>
         <div class="moment"><span class="moment-emoji">🏎️</span>Go-cart night in Denver</div>
         <div class="moment"><span class="moment-emoji">🍽️</span>Hosted dinners across houses</div>
         <div class="moment"><span class="moment-emoji">📹</span>10 days of content captured at every Vault</div>
@@ -4342,6 +4343,59 @@
         </div>
       </div>
 
+<style>
+.vlt-see{margin:34px 0 10px}
+.vlt-see h2{margin-bottom:6px}
+.vlt-sub{color:var(--medium-gray);margin:0 0 18px}
+.vlt-films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:0 0 30px}
+@media(max-width:700px){.vlt-films{grid-template-columns:minmax(0,1fr)}}
+.vlt-film,.vlt-pol{background:#fff;padding:10px 10px 0;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(80,50,30,.14);margin:0}
+.vlt-film:nth-child(1){transform:rotate(-.8deg)}.vlt-film:nth-child(2){transform:rotate(.7deg)}
+.vlt-scr{aspect-ratio:16/9;background:#111;position:relative;overflow:hidden}
+.vlt-scr button{all:unset;cursor:pointer;position:absolute;inset:0;display:block}
+.vlt-scr img,.vlt-scr video{width:100%;height:100%;object-fit:cover;display:block}
+.vlt-scr video[controls]{object-fit:contain}
+.vlt-play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--melody-pink);border:3px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.35);display:grid;place-items:center}
+.vlt-play::after{content:"";border-left:19px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vlt-len{position:absolute;right:8px;bottom:8px;font:600 12px/1 'JetBrains Mono',monospace;background:rgba(0,0,0,.7);color:#fff;padding:4px 7px;border-radius:4px}
+.vlt-cap{font-family:'Caveat',cursive;font-weight:700;font-size:21px;line-height:1.1;color:#333;padding:9px 4px 12px;text-align:center}
+.vlt-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}
+@media(max-width:900px){.vlt-wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.vlt-wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.vlt-pol{all:unset;box-sizing:border-box;display:block;cursor:zoom-in;background:#fff;padding:9px 9px 0;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(80,50,30,.14)}
+.vlt-pol:nth-child(4n+1){transform:rotate(-1.6deg)}.vlt-pol:nth-child(4n+2){transform:rotate(1.2deg)}.vlt-pol:nth-child(4n+3){transform:rotate(-.6deg)}.vlt-pol:nth-child(4n){transform:rotate(1.8deg)}
+.vlt-pol:focus-visible{outline:3px solid var(--fox-orange);outline-offset:4px}
+.vlt-ph{aspect-ratio:1/1;overflow:hidden;background:var(--warm-cream-deep)}
+.vlt-ph img,.vlt-ph video{width:100%;height:100%;object-fit:cover;display:block}
+.vlt-pol .vlt-cap{font-size:19px;padding:8px 3px 10px}
+.vlt-wall .vlt-more{display:none}.vlt-wall.open .vlt-more{display:block}
+.vlt-btn{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:2px dashed var(--charcoal);background:#fff;color:var(--charcoal);cursor:pointer;margin-top:20px}
+#vltLb{border:0;padding:0;background:transparent;max-width:min(96vw,1200px)}
+#vltLb::backdrop{background:rgba(26,20,16,.9)}
+#vltLb .f{background:#fff;padding:12px 12px 0;border-radius:4px}
+#vltLb img{max-height:76vh;width:auto;max-width:100%;display:block;margin:0 auto}
+#vltLb p{font-family:'Caveat',cursive;font-weight:700;font-size:24px;text-align:center;margin:0;padding:10px 8px 12px;color:#333}
+#vltLb .b{display:flex;justify-content:center;gap:10px;margin-top:12px}
+#vltLb .b button{font:inherit;font-weight:600;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #1a1a1a;background:#fff;cursor:pointer}
+</style>
+      <div class="vlt-see">
+        <h2>See it</h2>
+        <p class="vlt-sub">Films and photos from Denver, Berlin and Buenos Aires.</p>
+        <div class="vlt-films"><figure class="vlt-film"><div class="vlt-scr"><button type="button" data-vf="images/vault/rec-vault-builder" aria-label="Play: A Vault builder's story, Buenos Aires"><img src="images/vault/rec-vault-builder.jpg" alt="" loading="lazy"><span class="vlt-play"></span><span class="vlt-len">2:53</span></button></div><figcaption class="vlt-cap">A Vault builder's story, Buenos Aires</figcaption></figure><figure class="vlt-film"><div class="vlt-scr"><button type="button" data-vf="images/vault/rec-breakfast-ba" aria-label="Play: Builders Breakfast, Buenos Aires"><img src="images/vault/rec-breakfast-ba.jpg" alt="" loading="lazy"><span class="vlt-play"></span><span class="vlt-len">1:03</span></button></div><figcaption class="vlt-cap">Builders Breakfast, Buenos Aires</figcaption></figure></div>
+        <div class="vlt-wall" id="vltWall"><button type="button" class="vlt-pol" data-vi="0"><div class="vlt-ph"><img src="images/vault/denver-hub.jpg" alt="The co-working hub, Denver" loading="lazy"></div><div class="vlt-cap">The co-working hub, Denver</div></button><button type="button" class="vlt-pol" data-vi="1"><div class="vlt-ph"><img src="images/vault/berlin-wall-wide.jpg" alt="Painting the Berlin Wall together" loading="lazy"></div><div class="vlt-cap">Painting the Berlin Wall together</div></button><button type="button" class="vlt-pol" data-vi="2"><div class="vlt-ph"><video src="images/vault/soccer-ba.mp4" poster="images/vault/soccer-ba.jpg" muted loop playsinline autoplay aria-hidden="true"></video></div><div class="vlt-cap">Soccer tournament, Buenos Aires</div></button><button type="button" class="vlt-pol" data-vi="3"><div class="vlt-ph"><img src="images/vault/denver-female-builders.jpg" alt="Builders on the rooftop, Denver" loading="lazy"></div><div class="vlt-cap">Builders on the rooftop, Denver</div></button><button type="button" class="vlt-pol" data-vi="4"><div class="vlt-ph"><img src="images/vault/berlin-rooftop.jpg" alt="Sunset on the house rooftop, Berlin" loading="lazy"></div><div class="vlt-cap">Sunset on the house rooftop, Berlin</div></button><button type="button" class="vlt-pol" data-vi="5"><div class="vlt-ph"><img src="images/vault/berlin-hub.jpg" alt="Presentations in the hub, Berlin" loading="lazy"></div><div class="vlt-cap">Presentations in the hub, Berlin</div></button><button type="button" class="vlt-pol" data-vi="6"><div class="vlt-ph"><img src="images/vault/berlin-wall-1.jpg" alt="Builders on the wall, Berlin" loading="lazy"></div><div class="vlt-cap">Builders on the wall, Berlin</div></button><button type="button" class="vlt-pol" data-vi="7"><div class="vlt-ph"><img src="field-marketing/img/breakfast-ba-1.jpg" alt="Builders breakfast, Buenos Aires" loading="lazy"></div><div class="vlt-cap">Builders breakfast, Buenos Aires</div></button><button type="button" class="vlt-pol vlt-more" data-vi="8"><div class="vlt-ph"><img src="images/vault/berlin-laptops.jpg" alt="Building together, Berlin" loading="lazy"></div><div class="vlt-cap">Building together, Berlin</div></button><button type="button" class="vlt-pol vlt-more" data-vi="9"><div class="vlt-ph"><img src="images/vault/berlin-terrace.jpg" alt="Builders on the terrace, Berlin" loading="lazy"></div><div class="vlt-cap">Builders on the terrace, Berlin</div></button><button type="button" class="vlt-pol vlt-more" data-vi="10"><div class="vlt-ph"><img src="images/vault/berlin-wall-2.jpg" alt="Berlin Wall, mid-paint" loading="lazy"></div><div class="vlt-cap">Berlin Wall, mid-paint</div></button><button type="button" class="vlt-pol vlt-more" data-vi="11"><div class="vlt-ph"><img src="images/vault/berlin-house.jpg" alt="A full house, Berlin" loading="lazy"></div><div class="vlt-cap">A full house, Berlin</div></button><button type="button" class="vlt-pol vlt-more" data-vi="12"><div class="vlt-ph"><img src="images/vault/berlin-demo-crowd.jpg" alt="Builders outside the hub, Berlin" loading="lazy"></div><div class="vlt-cap">Builders outside the hub, Berlin</div></button><button type="button" class="vlt-pol vlt-more" data-vi="13"><div class="vlt-ph"><img src="images/vault/berlin-keyart.jpg" alt="Key art: Hacker Village, Berlin" loading="lazy"></div><div class="vlt-cap">Key art: Hacker Village, Berlin</div></button><button type="button" class="vlt-pol vlt-more" data-vi="14"><div class="vlt-ph"><img src="field-marketing/img/vault-ba-art.jpg" alt="Key art: Buenos Aires edition" loading="lazy"></div><div class="vlt-cap">Key art: Buenos Aires edition</div></button><button type="button" class="vlt-pol vlt-more" data-vi="15"><div class="vlt-ph"><img src="images/vault/hacker-pack.jpg" alt="The hacker pack" loading="lazy"></div><div class="vlt-cap">The hacker pack</div></button><button type="button" class="vlt-pol vlt-more" data-vi="16"><div class="vlt-ph"><img src="field-marketing/img/vault-swag.jpg" alt="The swag kit: jersey, hoodie, flag and ball" loading="lazy"></div><div class="vlt-cap">The swag kit: jersey, hoodie, flag and ball</div></button><button type="button" class="vlt-pol vlt-more" data-vi="17"><div class="vlt-ph"><img src="images/vault/denver-hoodie.jpg" alt="Me in The Vault hoodie, Denver" loading="lazy"></div><div class="vlt-cap">Me in The Vault hoodie, Denver</div></button></div>
+        <button type="button" class="vlt-btn" id="vltMore" aria-expanded="false">Show all 18 photos</button>
+      </div>
+      <dialog id="vltLb" aria-label="Photo viewer"><div class="f"><img id="vltImg" alt=""><p id="vltCap"></p></div><div class="b"><button type="button" id="vltPrev">← Prev</button><button type="button" id="vltClose">Close</button><button type="button" id="vltNext">Next →</button></div></dialog>
+      <script>(function(){
+var P=[["images/vault/denver-hub.jpg", "The co-working hub, Denver"], ["images/vault/berlin-wall-wide.jpg", "Painting the Berlin Wall together"], ["images/vault/soccer-ba.jpg", "Soccer tournament, Buenos Aires"], ["images/vault/denver-female-builders.jpg", "Builders on the rooftop, Denver"], ["images/vault/berlin-rooftop.jpg", "Sunset on the house rooftop, Berlin"], ["images/vault/berlin-hub.jpg", "Presentations in the hub, Berlin"], ["images/vault/berlin-wall-1.jpg", "Builders on the wall, Berlin"], ["field-marketing/img/breakfast-ba-1.jpg", "Builders breakfast, Buenos Aires"], ["images/vault/berlin-laptops.jpg", "Building together, Berlin"], ["images/vault/berlin-terrace.jpg", "Builders on the terrace, Berlin"], ["images/vault/berlin-wall-2.jpg", "Berlin Wall, mid-paint"], ["images/vault/berlin-house.jpg", "A full house, Berlin"], ["images/vault/berlin-demo-crowd.jpg", "Builders outside the hub, Berlin"], ["images/vault/berlin-keyart.jpg", "Key art: Hacker Village, Berlin"], ["field-marketing/img/vault-ba-art.jpg", "Key art: Buenos Aires edition"], ["images/vault/hacker-pack.jpg", "The hacker pack"], ["field-marketing/img/vault-swag.jpg", "The swag kit: jersey, hoodie, flag and ball"], ["images/vault/denver-hoodie.jpg", "Me in The Vault hoodie, Denver"]],lb=document.getElementById('vltLb'),im=document.getElementById('vltImg'),cp=document.getElementById('vltCap'),c=0;
+function sh(i){c=(i+P.length)%P.length;im.src=P[c][0];im.alt=P[c][1];cp.textContent=P[c][1]}
+document.getElementById('vltWall').addEventListener('click',function(e){var b=e.target.closest('[data-vi]');if(b){sh(+b.dataset.vi);lb.showModal()}});
+document.getElementById('vltPrev').onclick=function(){sh(c-1)};document.getElementById('vltNext').onclick=function(){sh(c+1)};document.getElementById('vltClose').onclick=function(){lb.close()};
+lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});
+document.addEventListener('keydown',function(e){if(!lb.open)return;if(e.key==='ArrowLeft')sh(c-1);if(e.key==='ArrowRight')sh(c+1)});
+var m=document.getElementById('vltMore'),w=document.getElementById('vltWall');m.onclick=function(){var o=w.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Show fewer photos':'Show all '+P.length+' photos'};
+document.querySelectorAll('[data-vf]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.vlt-film video').forEach(function(v){v.pause()});var v=document.createElement('video');v.src=b.dataset.vf+'.mp4';v.poster=b.dataset.vf+'.jpg';v.controls=true;v.playsInline=true;b.replaceWith(v);v.play().catch(function(){})})});
+})();</script>
       <hr>
 
       <h2>What I led</h2>
