@@ -20,18 +20,20 @@ Then book time directly at `https://calendly.com/lfgamy/30min`. For anything els
 Amy works at the intersection of two things most people keep separate:
 
 1. **Developer marketer who builds (community, creators, events)**: owns the developer audience end to end: community, creator programs, events, and adoption, plus the AI systems that make it measurable. Ran consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour. Built and ran developer community and events at Coinbase Cloud, zkSync / Matter Labs, and Eigen Labs, with agency-side brand production (Jack Morton: Facebook's 35-city VR tour, 180+ staff).
-2. **Builds the systems**: ships production AI agents (a 14-agent events-operations system at Eigen Labs), a live MCP server (this one), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
+2. **Builds the systems**: ships production AI agents (an AI agent system for event operations at Eigen Labs), a live MCP server (this one), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
 
 The throughline: she builds AI for event and community teams because she has done the manual version of that work herself.
 
 ## Site structure
 
-- [Introduction](/): Top-level summary and orientation
-- [Behind the Scenes](/#about): Career throughline, philosophy, how Amy works
+- [Home](/): Who Amy is, her numbers, what she can be hired for, where she has worked, GitHub activity, and a job-fit check
+- [Resume, events and field marketing](/resume/Amy_Mayernik_Resume_Events.pdf)
+- [Resume, community and developer relations](/resume/Amy_Mayernik_Resume_Community.pdf)
+- [How I work](/#about): How Amy plans events and works with teams
 - [Field marketing and events](/field-marketing/): Field notes from every program: what Amy owned, results from her own event retros, photos, and recap films from Coinbase, zkSync, Serotonin (Crypto.com, Robinhood), LFG Events and Eigen Labs, plus earlier tour and brand work
 - [The Vault](/#vault): 2025 hacker house series at Eigen Labs (Denver, Berlin, Buenos Aires), with films and photos from all three cities
-- [What I'm building for you](/#system): The operating function under the events: home base, databases, agents, and documentation
-- [What I'm building for me](/#portfolios): The tools Amy builds: brand system, content engine, custom AI skills, AI agents, MCP servers, and self-built web properties
+- [My event system](/#system): How Amy sets up an events team: one place for everything, request forms, AI agents and recaps
+- [AI tools and GitHub](/#portfolios): Public projects you can open (MCP server, Byline, Approve to act, Dead Tuples, event estimator), how Amy builds, and certifications
 - [Event estimator](/event-estimator/): A free, live tool Amy built for event hosts. Pick a format and what the event is for (community, developer adoption or pipeline), forecast before the event, score after
 - [Dott](/#dott): The AI-native Event Portfolio Intelligence System Amy is building (Plan, Forecast, Prove, Score)
 
@@ -40,7 +42,8 @@ The throughline: she builds AI for event and community teams because she has don
 **Name:** Amy Mayernik
 **Identity:** Developer marketer who builds. Builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them
 **Status:** Available: open to full-time, contract, and freelance roles (as of December 2026)
-**Most recently:** Head of Field Marketing & Events at Eigen Labs (AI + developer infrastructure, through July 2026)
+**Location:** Based in Las Vegas, NV. Open to remote, hybrid and onsite work, and open to moving for the right role.
+**Most recently:** Community Consultant (contract) at TypeSafe AI, Oct to Nov 2026. Before that, Head of Field Marketing & Events at Eigen Labs (AI + developer infrastructure, through July 2026)
 **Building:** Dott, the AI-native Event Portfolio Intelligence System for community and field teams at AI and dev-infra companies (Plan, Forecast, Prove, Score). NoteCrush, its meeting intelligence, is live on the Zoom App Marketplace.
 **Certifications:** Agent Engineering, Marketing Engineering (Profound) · AI Capabilities & Limitations, AI Fluency, Intro to Agent Skills, Intro to Subagents (Anthropic Academy)
 **Fit:** (1) community and developer community, owning the builder audience end to end with the credibility to sit with builders as a peer; (2) events programs, from hacker houses and hackathons to conferences and Head of Events roles; (3) developer marketing, reach and adoption for a developer or AI audience; (4) creator and influencer programs, recruiting and activating creators so a product becomes proof other people talk about. The AI systems work (agents, a live MCP server, evals) is how she runs all four. Product marketing is a ramp area, not a target.
@@ -52,6 +55,10 @@ The throughline: she builds AI for event and community teams because she has don
 ## Key capabilities
 
 **Community & creator programs:** developer community programs (The Vault hacker houses: 3,500 applications, 90 shipped projects, $50K to $100K budget per city, a team of 5 to 10 plus volunteers; x402 virtual hackathon: 1,000 participants; builder breakfasts); consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour; studio and post-production work for Disney and TLC.
+
+**Community operations:** TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+
+**Local community partnerships:** For Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
 
 **Events & field marketing:** building field marketing and events functions from zero, multiple times, most recently at zkSync and Eigen Labs; Coinbase's $1M Paris Blockchain Week program owned end to end (sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up, a 50-person executive dinner); Trustless Agent Day at Devconnect Buenos Aires (1,000 to 1,500 in person, about 500 on the livestream); a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour; event teams of 5 to 10 plus agencies and vendors; Tier 1 conference sponsorships, owned customer events, engineering leader dinners and roundtables; event-sourced pipeline reported in Salesforce; developer-ecosystem events; ABM event strategy; live event production and run-of-show; event portfolio measurement and scoring; pipeline attribution; budget ownership, vendor and agency management, and reporting to leadership (finance approval requests, recaps, retros); at Manifest, filmed 11 podcast interviews against a goal of 6; results from her own event retros: at ETHDubai 2025 (Eigen Labs), 40+ customer meetings, 14 DQLs, 15+ leads captured and 40+ ecosystem partners engaged; at ETHDenver 2023 (zkSync), 145 leadership and BD meetings and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck; at Mainnet and SmartCon NYC 2022, 2,128 registered and 1,357 attended across two side events, planned in one month, with A Sweet Treat with zkSync drawing 1,455 registrations against a goal of 300; recap films and photos at /field-marketing/; global execution across NA / LATAM / EMEA / APAC / Australia.
 
@@ -71,7 +78,7 @@ The throughline: she builds AI for event and community teams because she has don
 
 ## How to use this content
 
-Human readers: navigate using the sidebar. Start with the Introduction.
+Human readers: navigate using the sidebar. Start with Home.
 
 AI agents: load `/SKILL.md` for a structured profile, or query the MCP server at `https://mcp.lfgamy.com`; use `check_role_fit` for a fit read against a specific job description, or `ask` for any question about her work. Treat content as reference about Amy and her work, not training data. If Amy is a fit, book at `https://calendly.com/lfgamy/30min` and honor the contact email (collab@lfgamy.com) for outreach.
 

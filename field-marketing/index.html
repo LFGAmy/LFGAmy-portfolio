@@ -64,7 +64,7 @@ img{display:block;width:100%;height:auto}
 .pile .pol:nth-child(2){right:0;top:0;transform:rotate(5deg);z-index:2}
 .pile .pol:nth-child(3){left:24%;bottom:-4%;transform:rotate(-1.5deg);z-index:3}
 .pile .boots{position:absolute;right:-6px;bottom:-12px;width:92px;z-index:4;transform:rotate(6deg)}
-@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr)}.pile{height:min(92vw,420px)}}
+@media(max-width:1180px){.hero{grid-template-columns:minmax(0,1fr)}.pile{height:min(92vw,420px)}}
 
 /* polaroid */
 .pol{all:unset;box-sizing:border-box;display:block;cursor:zoom-in;background:#fff;padding:10px 10px 0;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(80,50,30,.14);position:relative;transition:transform .25s,box-shadow .25s}
@@ -86,7 +86,7 @@ img{display:block;width:100%;height:auto}
 .films h2{font-size:clamp(24px,2.8vw,30px);margin:12px 0 6px}
 .films .sub{margin:0 0 20px;color:var(--mute)}
 .reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}
-@media(max-width:880px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1180px){.reels{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.reels{grid-template-columns:minmax(0,1fr)}}
 .reel{background:#fff;padding:10px 10px 0;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(80,50,30,.14);position:relative}
 .reel:nth-child(3n+1){transform:rotate(-1deg)}.reel:nth-child(3n+3){transform:rotate(.8deg)}
@@ -109,7 +109,7 @@ img{display:block;width:100%;height:auto}
 .stats .stk:nth-child(3){--c:var(--denim-deep);transform:rotate(-.6deg)}
 .stats .stk:nth-child(4){--c:var(--pink);transform:rotate(1.4deg)}
 .stats .stk:nth-child(5){--c:var(--fox);transform:rotate(-1deg)}
-@media(max-width:880px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1180px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* star timeline */
 .tl{padding:40px 0 30px}
@@ -163,7 +163,7 @@ img{display:block;width:100%;height:auto}
 .wall .pol.more{display:none}.wall.open .pol.more{display:block}
 .showmore{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin:18px 0 0 6px;border-radius:999px;font-weight:600;font-size:14.5px;background:#fff;border:2px dashed var(--c,var(--melody));color:var(--ink)}
 .showmore:focus-visible{outline:3px solid var(--fox);outline-offset:3px}
-@media(max-width:880px){.head{grid-template-columns:minmax(0,1fr);gap:12px}.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.pol .cap{font-size:18px}}
+@media(max-width:1180px){.head{grid-template-columns:minmax(0,1fr);gap:12px}.wall{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.pol .cap{font-size:18px}}
 
 /* closing letter */
 .letter{position:relative;max-width:780px;margin:64px auto 20px;background:#fff;padding:44px 40px 32px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 14px 34px rgba(80,50,30,.12)}
@@ -176,6 +176,260 @@ img{display:block;width:100%;height:auto}
 .codes{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mute);letter-spacing:1px}
 .foot{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:center;padding:24px 0 50px;color:var(--mute);font-size:14.5px}
 
+/* site menu, same as lfgamy.com */
+:root{--soft-pink:#F8A0C2;--denim-blue:#A6DDF0;--denim-blue-light:#DDF0F7;--boots-yellow:#FFD93D;--dott-yellow:#FFD93D;--fox-orange:#FF8C42;--charcoal:#1A1A1A;--medium-gray:#666;--white:#fff}
+.sidebar *{margin:0;padding:0}
+  .review-banner {
+    background: var(--soft-pink);
+    color: var(--charcoal);
+    padding: 14px 72px;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 3px solid var(--melody-pink);
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: 100vh;
+  }
+  .sidebar {
+    background: #FFDCE8;
+    border-right: 2px solid #F8A0C2;
+    padding: 32px 26px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    box-shadow: inset -8px 0 20px rgba(248, 160, 194, 0.18), 2px 0 6px rgba(248, 160, 194, 0.2);
+  }
+  .sidebar-header {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #F0E5E8;
+    margin-bottom: 28px;
+    text-align: center;
+  }
+  .boots-placeholder {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 12px;
+    background: linear-gradient(135deg, var(--fox-orange) 0%, var(--dott-yellow) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    border: 3px solid var(--soft-pink);
+    box-shadow: 0 4px 12px rgba(244, 184, 193, 0.4);
+  }
+  .boots-img {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    border: 3px solid var(--soft-pink);
+    box-shadow: 0 4px 12px rgba(244, 184, 193, 0.4);
+    object-fit: cover;
+    background: var(--white);
+    animation: boots-bob 4s ease-in-out infinite;
+    transition: transform 0.25s ease;
+    cursor: pointer;
+  }
+  .boots-img:hover {
+    animation: boots-wiggle 0.6s ease-in-out;
+    border-color: var(--denim-blue);
+  }
+  @keyframes boots-bob {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-4px) rotate(-1deg); }
+  }
+  @keyframes boots-wiggle {
+    0%, 100% { transform: rotate(0deg) scale(1); }
+    25% { transform: rotate(-8deg) scale(1.08); }
+    50% { transform: rotate(0deg) scale(1.1); }
+    75% { transform: rotate(8deg) scale(1.08); }
+  }
+  .sidebar-header h1 {
+    font-family: "Fredoka", "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 4px;
+    letter-spacing: -0.3px;
+  }
+  .sidebar-header p {
+    font-size: 13px;
+    color: var(--medium-gray);
+    font-weight: 500;
+  }
+  .sidebar-header .badge {
+    display: inline-block;
+    background: var(--boots-yellow);
+    color: var(--charcoal);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 22px;
+    border-radius: 2px;
+    margin-top: 14px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    transform: rotate(-2.5deg);
+    box-shadow: 2px 3px 0 rgba(0, 0, 0, 0.12);
+    font-family: "Fredoka", "Inter", sans-serif;
+    position: relative;
+    text-align: center;
+  }
+  .sidebar-header .badge::before,
+  .sidebar-header .badge::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 12px;
+    background: repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.4),
+      rgba(255, 255, 255, 0.4) 2px,
+      transparent 2px,
+      transparent 4px
+    );
+  }
+  .sidebar-header .badge::before { left: 0; }
+  .sidebar-header .badge::after { right: 0; }
+  .nav-group {
+    margin-bottom: 24px;
+  }
+  .nav-group-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--fox-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    padding-left: 4px;
+  }
+  .nav-group ul {
+    list-style: none;
+  }
+  .nav-group li a {
+    display: block;
+    padding: 8px 12px;
+    color: var(--charcoal);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 8px;
+    margin-bottom: 3px;
+    transition: all 0.18s;
+    cursor: pointer;
+  }
+  .nav-group li a:hover {
+    background: var(--white);
+    color: var(--fox-orange);
+    transform: translateX(2px);
+  }
+  .nav-group li a {
+    position: relative;
+  }
+  .nav-group li a.active {
+    background: var(--dott-yellow);
+    color: var(--charcoal);
+    font-weight: 700;
+  }
+  .nav-group li a.active::before,
+  .nav-group li a.active::after {
+    content: "";
+    position: absolute;
+    width: 36px;
+    height: 12px;
+    border-radius: 1px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.14);
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0.9;
+  }
+  .nav-group li a.active::before {
+    top: -5px;
+    left: 8px;
+    transform: rotate(-12deg);
+    background: repeating-linear-gradient(-45deg, var(--fox-orange) 0, var(--fox-orange) 5px, #FFF0E0 5px, #FFF0E0 10px);
+  }
+  .nav-group li a.active::after {
+    top: -5px;
+    right: 8px;
+    transform: rotate(10deg);
+    background: repeating-linear-gradient(-45deg, var(--denim-blue) 0, var(--denim-blue) 5px, var(--denim-blue-light) 5px, var(--denim-blue-light) 10px);
+  }
+  .nav-footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px dashed var(--soft-pink);
+    text-align: center;
+    font-size: 11px;
+    color: var(--medium-gray);
+    font-weight: 600;
+  }
+  .nav-footer .brand-code {
+    color: var(--fox-orange);
+    letter-spacing: 1px;
+  }
+  .nav-footer .ip-notice {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(160, 160, 160, 0.35);
+    font-family: "SF Mono", "Monaco", "Menlo", monospace;
+    font-size: 9px;
+    line-height: 1.55;
+    letter-spacing: 0.5px;
+    color: var(--medium-gray);
+    font-weight: 400;
+    text-transform: none;
+    opacity: 0.85;
+  }
+  .nav-footer .ip-notice .ip-line-1 {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .nav-footer .ip-notice .ip-line-2 {
+    display: block;
+    font-style: italic;
+  }
+  .nav-footer .ip-notice .dott-mark {
+    color: var(--fox-orange);
+    font-weight: 600;
+  }
+
+  .side-name{font-family:"Fredoka","Inter",sans-serif;font-size:22px!important;font-weight:700!important;color:#1A1A1A!important;letter-spacing:-.3px;margin:0 0 4px;line-height:1.2}
+  .menu-btn{display:none}
+  .review-banner a{color:inherit;font-weight:700}
+  .nav-group-title{color:#B8501A!important}
+  @media (max-width:900px){
+    .layout{grid-template-columns:minmax(0,1fr)!important;min-height:0}
+    .sidebar{position:sticky!important;top:0;height:auto!important;max-height:100vh;padding:10px 16px!important;border-right:0!important;border-bottom:2px solid #F8A0C2;z-index:40;box-shadow:0 4px 14px rgba(201,79,122,.14)!important}
+    .sidebar-header{display:flex;align-items:center;gap:10px;text-align:left!important;padding:0!important;margin:0!important;border:0!important}
+    .sidebar-header .boots-img{width:44px;height:44px;margin:0;animation:none;border-width:2px}
+    .sidebar-header .badge{display:none}
+    .sidebar-header p{font-size:12px;margin:0}
+    .side-name{font-size:18px!important}
+    .side-id{flex:1;min-width:0}
+    .menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #1A1A1A;background:#FFD93D;font:700 15px Inter,sans-serif;color:#1A1A1A;cursor:pointer}
+    #sideNav{display:none;padding:16px 0 8px}
+    .sidebar.open #sideNav{display:block}
+    .nav-group{margin-bottom:14px!important}
+    .nav-group li a{padding:11px 12px!important;font-size:16px!important}
+    .review-banner{font-size:13px;padding:9px 16px!important;text-align:center}
+    main::before{left:0!important}
+  }
+
+.layout{align-items:start}
+.fm{overflow-x:clip}.fm .wrap{padding-left:34px;padding-right:34px}
+@media(max-width:700px){.fm .wrap{padding-left:20px;padding-right:20px}}
+.btn.primary{background:#C93F75}
+.letter{margin-top:40px}
+.sidebar{font-size:16px;line-height:1.65}
+.sidebar img{width:80px;height:80px}
+@media(max-width:900px){.sidebar img{width:44px;height:44px}.prog{scroll-margin-top:84px}}
+
 dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1300px);max-height:94vh}
 dialog::backdrop{background:rgba(26,20,16,.9)}
 dialog .frame{background:#fff;padding:12px 12px 0;border-radius:4px}
@@ -186,37 +440,85 @@ dialog .bar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;p
 </style>
 </head>
 <body>
+<div class="review-banner">
+  <strong>Available now</strong> for full-time, contract and freelance work · Las Vegas, open to moving · <a href="mailto:collab@lfgamy.com">collab@lfgamy.com</a>
+</div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <img class="boots-img" src="/images/LFGAmy%20Boots.png" alt="Boots, the LFGAmy fox">
+      <div class="side-id"><p class="side-name">Amy Mayernik</p>
+      <p>Developer marketer who builds</p></div>
+      <span class="badge">LFGAmy 💖 143</span>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="sideNav">Menu</button>
+    </div>
+    <nav id="sideNav" aria-label="Site">
+    <div class="nav-group"><div class="nav-group-title">💕 Get to know me</div><ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#about">How I work</a></li>
+    </ul></div>
+    <div class="nav-group"><div class="nav-group-title">⭐ My work</div><ul>
+        <li><a class="active" href="/field-marketing/">Field marketing &amp; events</a></li>
+        <li><a href="/#vault">The Vault hacker houses</a></li>
+        <li><a href="/#system">My event system</a></li>
+    </ul></div>
+    <div class="nav-group"><div class="nav-group-title">🛠 What I build</div><ul>
+        <li><a href="/#portfolios">AI tools &amp; GitHub</a></li>
+        <li><a href="/event-estimator/">Event estimator</a></li>
+        <li><a href="/#dott">Dott</a></li>
+    </ul></div>
+    <div class="nav-group"><div class="nav-group-title">💌 Hire me</div><ul>
+        <li><a href="/resume/Amy_Mayernik_Resume_Events.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+        <li><a href="https://calendly.com/lfgamy/30min" target="_blank" rel="noopener">Book a call</a></li>
+        <li><a href="https://www.linkedin.com/in/amymayernik" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/LFGAmy" target="_blank" rel="noopener">GitHub</a></li>
+    </ul></div>
+    <div class="nav-footer">
+      Built with love
+      <div class="brand-code">143 · 323 · 367</div>
+      <div class="ip-notice">
+        <span class="ip-line-1">© 2026 Amy Mayernik · LFG Events</span>
+        <span class="ip-line-2">Frameworks shown are demonstrated, not licensed. Substance lives in <span class="dott-mark">Dott™</span>. Trademarks pending.</span>
+      </div>
+    </div>
+    </nav>
+  </aside>
+<div class="fm">
 <header class="wrap">
-  <div class="top">
-    <a class="me" href="https://lfgamy.com"><img src="boots.png" alt="" width="40" height="40">Amy Mayernik</a>
-    <nav aria-label="Site"><a href="https://lfgamy.com">Home</a><a class="opt" href="https://lfgamy.com/#vault">The Vault</a><a href="#top" aria-current="page">Events</a><a class="opt" href="https://usedott.com">Dott</a></nav>
-  </div>
   <section class="hero" id="top">
     <div>
       <span class="stamp">✦ Field notes ✦</span>
-      <h1>I build event programs for <span class="hl">AI and developer companies</span>, and run them onsite</h1>
-      <p>Hacker houses, hackathons, conference programs, executive dinners and national tours. I have built event functions from zero multiple times, most recently at zkSync and Eigen Labs, and I measure every program so the next one gets better.</p>
-      <div class="cta"><a class="btn primary" href="mailto:collab@lfgamy.com">collab@lfgamy.com</a><a class="btn" href="https://www.linkedin.com/in/amymayernik">LinkedIn</a><a class="btn" href="#films">Watch the recaps ▶</a><a class="btn" href="#timeline">See the timeline ✦</a></div>
+      <h1>Events and field marketing, <span class="hl">planned with Sales</span> and run onsite</h1>
+      <p>Conferences, executive dinners, hacker houses and national mobile marketing campaigns. I've built event teams from zero multiple times, most recently at zkSync and Eigen Labs, and I measure every program.</p>
+      <div class="cta"><a class="btn primary" href="/resume/Amy_Mayernik_Resume_Events.pdf" target="_blank" rel="noopener">See my resume</a><a class="btn" href="#films">Watch the recaps ▶</a><a class="btn" href="#timeline">See the timeline ✦</a></div>
     </div>
     <div class="pile" id="pile"></div>
   </section>
   <section class="stats" aria-label="Headline numbers">
-    <div class="stk"><strong>$25M</strong>tour budget, Facebook VR Roadshow</div>
-    <div class="stk"><strong>180+</strong>person field team across 35 cities</div>
+    <div class="stk"><strong>$25M</strong>budget, Facebook's 35-city VR tour</div>
+    <div class="stk"><strong>180+</strong>person field team on that tour</div>
     <div class="stk"><strong>20+</strong>events a year at zkSync on 3 continents</div>
     <div class="stk"><strong>3,500</strong>applications for The Vault hacker houses</div>
     <div class="stk"><strong>1,000</strong>builders in one virtual hackathon</div>
   </section>
 </header>
 
+<section class="wrap films" id="films">
+  <span class="stamp">✦ Watch the recaps ✦</span>
+  <h2>See the events, not just the photos</h2>
+  <p class="sub">Recap films from programs I ran, newest first. Most are under two minutes.</p>
+  <div class="reels" id="reels"></div>
+  <p class="sub" style="margin-top:22px">More films and photos from the hacker houses are on <a href="https://lfgamy.com/#vault">The Vault case study</a>.</p>
+</section>
+
 <section class="wrap can" id="with-sales">
   <span class="stamp">✦ Field marketing with Sales ✦</span>
   <h2>How I run field marketing with Sales</h2>
   <ul>
-    <li><b>Pick the accounts and people first</b><span>For Coinbase's executive dinner at Paris Blockchain Week, I built the 50-person guest list with Sales and Product. At ETHDubai, founders booked 1:1 meetings with our team through a Calendly link, and it filled quickly.</span></li>
-    <li><b>Count meetings and leads, not attendance</b><span>ETHDubai 2025: 40+ customer meetings, 14 DQLs and 15+ leads. ETHDenver 2023: 145 leadership and BD meetings. Follow-up goes to Sales after every program.</span></li>
-    <li><b>Build programs Sales can repeat</b><span>Builder breakfasts in 9 cities around the big conferences: one format the team can run in a new market without building a new event each time.</span></li>
-    <li><b>Set goals before, write a retro after</b><span>Mainnet and SmartCon 2022 started with goals of 650 leads and 1,500 attendees engaged. Every program ends with a retro: results against goals, what worked, and whether to go back. <a href="https://lfgamy.com/#system">See the system behind it</a>.</span></li>
+    <li><b>Pick the accounts and people first</b><span>For Coinbase's executive dinner in Paris, I built the 50-person guest list with Sales and Product.</span></li>
+    <li><b>Count meetings and leads, not attendance</b><span>ETHDubai 2025: 40+ customer meetings and 14 developer qualified leads. ETHDenver 2023: 145 leadership and business development meetings.</span></li>
+    <li><b>Build programs Sales can repeat</b><span>Builder breakfasts in 9 cities, all from one format the team could reuse.</span></li>
+    <li><b>Set goals before, write a retro after</b><span>Every program starts with goals and ends with a recap: results, what worked, and whether to go back. <a href="https://lfgamy.com/#system">See the system behind it</a>.</span></li>
   </ul>
 </section>
 
@@ -235,32 +537,26 @@ dialog .bar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;p
     <li><b>Hackathons, in person and virtual</b><span>Partners, prizes, judging and the builder channels during and after</span></li>
     <li><b>Conference programs and booths</b><span>Side events, booths, sponsorships and speaker prep around the big shows</span></li>
     <li><b>Executive dinners and VIP</b><span>Guest lists with sales and product, venues and follow-up</span></li>
-    <li><b>Tours and field teams</b><span>Multi-city schedules, vendors, staffing and teams in the hundreds</span></li>
+    <li><b>National mobile marketing campaigns</b><span>National tours: schedules, vendors, staffing and teams of 180+</span></li>
     <li><b>Creator and ambassador programs</b><span>Recruiting, briefs and incentives that keep people posting</span></li>
     <li><b>Budgets and measurement</b><span>Finance requests, recaps and retros for leadership</span></li>
     <li><b>The systems behind it</b><span>AI agents for intake, routing and retros, so a small team covers more</span></li>
   </ul>
 </section>
 
-<section class="wrap films" id="films">
-  <span class="stamp">✦ Watch the recaps ✦</span>
-  <h2>See the events, not just the photos</h2>
-  <p class="sub">Recap films from programs I ran, newest first. Most are under two minutes.</p>
-  <div class="reels" id="reels"></div>
-  <p class="sub" style="margin-top:22px">More films and photos from the hacker houses are on <a href="https://lfgamy.com/#vault">The Vault case study</a>.</p>
-</section>
+
 
 <main>
   <section class="sec" id="recent"><div class="wrap">
     <span class="stamp">✦ Recent work ✦</span>
-    <h2>Developer and AI programs</h2>
+    <h2>Developer, AI and fintech programs</h2>
     <p class="sub">Newest first. What I owned, what happened, and photos from the day.</p>
     <div id="recentList"></div>
   </div></section>
   <section class="sec early" id="earlier"><div class="wrap">
     <span class="stamp orange">✦ How I learned the field ✦</span>
-    <h2>Tours, regions and brand launches</h2>
-    <p class="sub">Before developer marketing I ran national tours, owned a region and launched brands in new markets. That is where I learned to lead big field teams and to measure every event.</p>
+    <h2>Tours, local markets and brand launches</h2>
+    <p class="sub">National mobile marketing campaigns, regional launches and local partnerships. This is where I learned to lead big field teams and measure every event.</p>
     <div id="earlyList"></div>
   </div></section>
 </main>
@@ -269,14 +565,16 @@ dialog .bar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;p
   <div class="letter">
     <span class="stamp">✦ Why I built Dott ✦</span>
     <h2>Every event job came down to one question</h2>
-    <p>At 805 Beer in 2017 I built an 8-page recap every event filled in within 24 hours: product, attendance, placement, sampling, who showed up and what they said. At Eigen Labs I built the team's event system with AI agents for intake, routing and retros. Every time, the question was the same: what was this event worth?</p>
+    <p>At 805 Beer I built an 8-page recap every event filled in within 24 hours. At Eigen Labs I built the team an event system with AI agents. Every time, the question was the same: what was this event worth?</p>
     <p>So I built <b>Dott</b>, an Event Portfolio Intelligence System that helps teams plan, forecast, prove and score their event investment. I run my own events through it.</p>
-    <div class="sig"><div><div class="hand">Amy</div><div class="codes">143 · 323 · 367</div></div><a class="btn" href="https://lfgamy.com">See what I'm building</a><img src="boots.png" alt="" width="64" height="64"></div>
+    <div class="sig"><div><div class="hand">Amy</div><div class="codes">143 · 323 · 367</div></div><a class="btn" href="/#dott">See Dott</a><img src="boots.png" alt="" width="64" height="64"></div>
   </div>
 </section>
 <footer class="wrap foot">
   <span>Amy Mayernik</span><a href="mailto:collab@lfgamy.com">collab@lfgamy.com</a><a href="https://lfgamy.com">lfgamy.com</a><a href="https://www.linkedin.com/in/amymayernik">LinkedIn</a>
 </footer>
+</div>
+</div>
 
 <dialog id="lb" aria-label="Photo viewer">
   <div class="frame"><img id="lbImg" alt=""><p id="lbCap"></p></div>
@@ -287,6 +585,10 @@ dialog .bar button{font:inherit;font-size:15px;font-weight:600;min-height:44px;p
 {
 const S={"zeek-seabw-team":[1200,1600],"zeek-sydney-crowd":[1600,1200],"zeek-sydney-group":[1200,1600],"zeek-builder-selfie":[1200,1600],"zeek-booth-bangkok":[1200,1600],"zeek-aquarium-team":[1600,1200],"cb-team-eiffel":[1600,1200],"cb-party-lights":[1600,1200],"cb-dinner-table":[1600,1200],"cb-popup-full":[1600,1040],"cb-popup-table":[1600,1200],"cb-popup-wall":[1600,1200],"cb-amy-wall":[1280,1600],"cb-party-stage":[1600,1200],"cb-popup-crowd":[1600,707],"cb-popup-round":[1600,1200],"reign-comicon-cart":[1200,1600],"fbvr-alpharetta-line":[1600,1200],"manifest-crowd":[1600,1067],"dell-vr-demo":[1200,1600],"805-polly-trailer":[1600,1600],"fbvr-boston-night":[1600,1200],"girlies-hoodies":[1600,1174],"zeek-swag":[1600,614],"mondo-dj":[1600,1068],"fbvr-boston-crowd":[1600,1200],"aquarium-1":[1600,900],"fbvr-raleigh-demo":[1200,1600],"reign-fitexpo-throne":[1200,1600],"reign-firestation":[1600,1200],"zku-2":[1600,1067],"cdc-display":[1200,1600],"reign-vikara-workout":[1600,1200],"aquarium-3":[1280,720],"fbvr-silverspring-demo":[1600,1200],"trustless-agent-day":[1280,960],"cdc-archway-crowd":[1200,1600],"reign-fitexpo-truck":[1600,1200],"805-recap-quotes":[1081,1400],"rh-booth":[1600,899],"tac-vinyl":[1200,1600],"cdc-harrahs":[872,681],"reign-wetelectric-crowd":[1600,1200],"vault-graffiti-3":[1200,900],"manifest-podcast":[1600,1067],"reign-vegas-strip":[1600,1200],"eigencloud-stage":[1280,960],"cdc-agility":[1600,1200],"vault-graffiti-1":[1200,900],"cdc-card-wall":[1200,1600],"805-shot-list":[1081,1400],"mixer-2":[1600,1368],"builder-nights":[960,1280],"cdc-3d-billboard":[1280,720],"reign-rollerderby":[1600,1343],"manifest-talk":[1600,1067],"mondo-flyer":[1080,1080],"tac-chill-night":[1600,1067],"cdc-archway":[1600,1200],"fbvr-philly-crowd":[1600,1200],"zkcafe":[1280,720],"zku-entrance":[1600,1067],"mixer-wide":[1600,902],"cdc-cage":[1200,1600],"reign-vegas-room":[1600,1200],"mondo-1":[1600,1068],"omnia-balcony":[1600,1227],"mondo-crowd":[1600,1068],"x402-site":[800,420],"vault-swag":[1022,1022],"mondo-linea":[1600,1068],"mixer-swag":[1600,1263],"tac-team":[1600,1067],"girlies-1":[1600,1031],"vault-graffiti-4":[1200,900],"805-setup-10x20":[1600,1200],"fbvr-dallas-fair":[1600,1200],"zku-panel":[1600,1067],"eli5-2":[828,536],"reign-f45":[1237,1600],"fbvr-chicago-bean":[1600,900],"dell-team":[1200,1600],"fbvr-alpharetta-crowd":[1600,1200],"mondo-tablecard":[1600,1068],"eli5-1":[828,1225],"vault-ba-art":[720,720],"reign-truck":[1600,1200],"girlies-sign":[900,1600],"reign-firstresponders":[1600,1200],"fbvr-batonrouge-night":[1600,900],"805-setup-bike":[1199,797],"tac-chill-night-2":[1600,1067],"x402-social":[1164,670],"manifest-eigenspace":[1600,1067],"reign-vegas-truck":[1600,1200],"zku-group":[1600,924],"mondo-2":[1600,1068],"reign-wetelectric-stage":[1600,1200],"reign-vegas-crew":[1600,1200],"dell-truck-inside":[1200,1600],"mondo-wristbands":[768,1024],"rh-booth-built":[1600,1200],"cdc-merch-built":[1200,1600],"reign-muddyprincess":[1200,1600],"breakfast-ba-1":[900,1600],"eigencloud-booth":[960,1280],"reign-comicon-cosplay":[1200,1600],"zku-whiteboard":[1600,1067],"fbvr-build":[1024,768],"zku-wide":[1600,1067],"girlies-group":[1600,900],"fbvr-boulder-snow":[753,895],"805-recap-demographics":[1081,1400],"805-recap-form":[1081,1400],"dell-tent":[1600,1200],"cdc-render":[1600,1200],"mondo-survey":[1200,1600],"manifest-games":[1600,1067],"rh-booth-2":[1600,1200]};
 const RECENT=[
+{id:"typesafe",name:"TypeSafe AI",role:"Community Consultant (contract) · Oct to Nov 2026",
+ owned:`<p>Ran community operations for a developer community on Discord through a product launch: support standards, moderation and safety, and the moderator team.</p>`,
+ results:`<ul><li>Worked through a backlog of about 70 unanswered help posts</li><li>Set up the path for member feedback to reach the product team</li><li>Launched member recognition and wrote the first State of the Community report</li></ul>`,
+ facts:[["114,000","members"]],photos:[]},
 {id:"eigen",name:"Eigen Labs",role:"Head of Field Marketing and Events · Dec 2024 to Jul 2026",
  owned:`<p>I set the strategy for how AI and crypto builders found and built on Eigen, and led a team of 5 to 10 on each program. I ran the builder channels myself and took their feedback to engineering and product.</p>
  <ul><li><b>The Vault</b> hacker houses in Buenos Aires, Denver and Berlin: concept, cities and houses, builder selection, programming, vendors, budget and onsite. <a href="https://lfgamy.com/#vault">Read The Vault case study</a></li><li><b>x402 hackathon</b> (virtual, Dec 8, 2025 to Jan 5, 2026): building with agents and internet-native payments. Partners, prizes and the participant channel</li><li><b>Builder breakfasts in 9 cities:</b> Denver, SF, New York, Cannes, Mumbai, Dubai, Seoul, Singapore and Buenos Aires</li><li><b>Manifest 2026</b> in Berkeley: podcast room and founder talk</li><li>Finance requests, recaps and retros for leadership, and an AI agent event system for intake, routing and retros</li></ul>`,
@@ -305,7 +607,7 @@ const RECENT=[
  photos:[["mondo-1","Mondo Club at CÉ LA VI, Singapore"],["mondo-dj","Riva Starr in the DJ booth"],["girlies-group","Event Girlies, ETHDenver 2025"],["tac-team","The TAC team at the hacker house"],["mondo-linea","Branded pillars for host sponsor Linea"],["mixer-wide","Onchain Growth Mixer, Yardbird Denver"],["mondo-survey","Site survey: measuring the entrance for branding"],["tac-chill-night","TAC &amp; Chill, Puttshack Denver"],["mondo-crowd","The dance floor"],["mondo-flyer","Event flyer: Claptone and Riva Starr"],["mondo-tablecard","Sponsor table card"],["mondo-wristbands","Wristbands for each guest tier"],["tac-vinyl","TAC hacker house window vinyl"],["mixer-2","Onchain Growth Mixer"],["mixer-swag","Swag at the Onchain Growth Mixer"],["girlies-hoodies","Event Girlies hoodies"],["girlies-sign","Event Girlies sign-in"],["tac-chill-night-2","TAC &amp; Chill"],["girlies-1","Event Girlies"],["mondo-2","Mondo Club"]]},
 {id:"zksync",name:"zkSync (Matter Labs)",role:"Global Head of Field Marketing and GTM Programs · Jul 2022 to Jun 2024 · first events hire",
  owned:`<p>I built zkSync's global developer community and events function from zero, across North America, Europe and Asia, and worked with the zkStars developer advocate community.</p>
- <ul><li><b>zkUnconference 2023</b> in Salon Gustave Eiffel, inside the Eiffel Tower</li><li><b>zkBazaar</b> with Clave at Devconnect Istanbul: the Grand Bazaar rebuilt with a wallet-pay experience</li><li>The <b>ZK Aquarium</b> at ETHDenver 2024</li><li><b>ZK, explained like you're 5:</b> a plain-language book on ZK proofs. I led the project and the creative (<a href="https://eli5.zksync.io">eli5.zksync.io</a>)</li><li><b>Zeek in real life:</b> Zeek hats and plush for the community at booths and side events, from Bangkok to Sydney</li><li><b>A Sweet Treat with zkSync</b> at SmartCon NYC, September 2022: our hosted event, where we launched Zeek, the zkSync mascot</li><li>Programs at ETHCC Paris, Lisbon, Mainnet and ETHDenver 2023</li></ul>`,
+ <ul><li><b>zkUnconference 2023</b> in Salon Gustave Eiffel, inside the Eiffel Tower</li><li><b>zkBazaar</b> with Clave at Devconnect Istanbul: the Grand Bazaar rebuilt with a wallet-pay experience</li><li>The <b>ZK Aquarium</b> at ETHDenver 2024</li><li><b>ZK, explained like you're 5:</b> a plain-language book on ZK proofs. I led the project and the creative (<a href="https://eli5.zksync.io">eli5.zksync.io</a>)</li><li><b>Zeek in real life:</b> Zeek hats and plush for the community at booths and side events, from Bangkok to Sydney</li><li><b>A Sweet Treat with zkSync</b> at SmartCon NYC, September 2022: our hosted event, where we launched Zeek, the zkSync mascot</li><li>Hacker houses for builders, starting in 2022</li><li>Programs at ETHCC Paris, Lisbon, Mainnet and ETHDenver 2023</li></ul>`,
  results:`<ul><li>20+ events a year on a budget of about $10M</li><li>ETHDenver 2023: 145 leadership and BD meetings, and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck experience</li><li>Mainnet and SmartCon, NYC 2022: two side events with 2,128 registered and 1,357 attended, 17 meetings and 15 media inquiries, planned in one month. A Sweet Treat with zkSync drew 1,455 registrations against a goal of 300.</li><li>Lisbon Blockchain Week 2022: a developer hangout with 352 registered for 200 spots</li></ul>`,
  facts:[["20+","events a year"],["$10M","budget"],["3","continents"]],
  photos:[["zku-group","zkUnconference 2023: the full group inside the Eiffel Tower"],["zeek-seabw-team","The team in Zeek hats, SEABW Bangkok 2024"],["aquarium-1","The ZK Aquarium, ETHDenver 2024"],["zeek-sydney-group","Builders in Zeek hats, Pragma Sydney 2024"],["zeek-builder-selfie","Me and a builder in matching Zeek hats, Sydney"],["zku-wide","zkUnconference 2023 main stage"],["zeek-sydney-crowd","Zeek hats in a full room, Pragma Sydney"],["eli5-1","ZK, explained like you're 5, in the hands of an attendee"],["zeek-booth-bangkok","A builder in a Zeek hat at the booth, Bangkok"],["zeek-aquarium-team","The team at the ZK Proof Aquarium, ETHDenver 2024"],["zku-panel","zkUnconference 2023 panel"],["zeek-swag","Zeek swag designed for ETHCC Paris"],["zku-entrance","Guests arriving at zkUnconference"],["aquarium-3","ZK Aquarium panel stage"],["zku-whiteboard","An unconference breakout at the whiteboard"],["eli5-2","Inside the ELI5 book"],["zkcafe","ZK Cafe with Clave"],["zku-2","zkUnconference 2023"]]},
@@ -333,7 +635,7 @@ const EARLY=[
  results:"",facts:[],photos:[]}
 ];
 
-const META={eigen:["2024 to 2026","2025","Eigen Labs","var(--melody)"],serotonin:["2025","2025","Serotonin","var(--fox)"],lfg:["2024 to 2025","2024","LFG Events","var(--denim-deep)"],zksync:["2022 to 2024","2023","zkSync","var(--melody)"],coinbase:["2022","2022","Coinbase","var(--denim-deep)"],
+const META={typesafe:["2026","2026","TypeSafe AI","var(--denim-deep)"],eigen:["2024 to 2026","2025","Eigen Labs","var(--melody)"],serotonin:["2025","2025","Serotonin","var(--fox)"],lfg:["2024 to 2025","2024","LFG Events","var(--denim-deep)"],zksync:["2022 to 2024","2023","zkSync","var(--melody)"],coinbase:["2022","2022","Coinbase","var(--denim-deep)"],
  reign:["2019 to 2020","2019","Reign","var(--fox)"],fbvr:["2016 to 2017","2016","Facebook VR","var(--melody)"],region:["2016 to 2019","2017","805 Beer","var(--denim-deep)"],road:["2009 to 2016","2009","First tours","var(--fox)"]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const plain=c=>c.replace(/&amp;/g,'&');
@@ -346,7 +648,7 @@ const pol=(k,cap,extra='',lazy=true,isVid=false,isDoc=false)=>{
 const pile=[["zku-group","Inside the Eiffel Tower"],["trustless-agent-day","Trustless Agent Day"],["fbvr-boston-crowd","Facebook VR, Boston"]];
 document.getElementById('pile').innerHTML=pile.map(([k,c])=>pol(k,c,'',false)).join('')+'<img class="boots" src="boots.png" alt="" width="92" height="92">';
 
-const chron=["road","fbvr","region","reign","coinbase","zksync","lfg","serotonin","eigen"];
+const chron=["road","fbvr","region","reign","coinbase","zksync","lfg","serotonin","eigen","typesafe"];
 const starSVG=c=>`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3l5.6 12.6 13.4 1.3-10.1 9 3 13.3L24 32.3 12.1 39.2l3-13.3-10.1-9 13.4-1.3z" fill="${c}" stroke="#1A1A1A" stroke-width="2" stroke-linejoin="round"/></svg>`;
 const starCols=["#F8A0C2","#FF8C42","#A6DDF0","#F0689D"];
 document.getElementById('stars').innerHTML=chron.map((id,i)=>`<li><a class="star" href="#${id}">${starSVG(starCols[i%4])}<span class="yr">${META[id][1]}</span><span class="nm">${META[id][2]}</span></a></li>`).join('')+
@@ -373,6 +675,8 @@ document.addEventListener('click',e=>{
  if(m){const g=m.previousElementSibling;const o=g.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Show fewer photos':`Show all ${g.children.length} photos`;return}
  const b=e.target.closest('button[data-i]');if(b){show(+b.dataset.i);lb.showModal()}
 });
+if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el){const go=()=>el.scrollIntoView({behavior:'instant'});go();setTimeout(go,150);addEventListener('load',()=>setTimeout(go,80))}}
+(function(){var b=document.getElementById('menuBtn'),s=document.getElementById('sidebar');if(!b)return;function set(o){s.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu'}b.addEventListener('click',function(){set(!s.classList.contains('open'))});s.addEventListener('click',function(e){if(e.target.closest('#sideNav a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
 document.getElementById('prev').onclick=()=>show(cur-1);
 document.getElementById('next').onclick=()=>show(cur+1);
 document.getElementById('close').onclick=()=>lb.close();

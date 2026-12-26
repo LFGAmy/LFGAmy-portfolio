@@ -35,7 +35,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 ## Where I've shipped
 
-**In-house roles:** Dott (founder, current), Eigen Labs (Head of Field Marketing & Events, through July 2026: The Vault hacker houses on $50K to $100K per city with a team of 5 to 10 plus volunteers, finance requests, recaps, and retros for leadership), zkSync / Matter Labs (Global Head of Field Marketing & GTM Programs, built the global event function from zero, 20+ annual events across NA / Europe / Asia), Coinbase Cloud (Global Field Marketing Manager, Developer Ecosystem), Switch (Senior Field Marketing Manager at a full-service creative agency and production house, where I led B2B and B2C campaigns).
+**In-house roles:** Dott (founder, current), TypeSafe AI (Community Consultant, contract, Oct to Nov 2026), Eigen Labs (Head of Field Marketing & Events, through July 2026: The Vault hacker houses on $50K to $100K per city with a team of 5 to 10 plus volunteers, finance requests, recaps, and retros for leadership), zkSync / Matter Labs (Global Head of Field Marketing & GTM Programs, built the global event function from zero, 20+ annual events across NA / Europe / Asia), Coinbase Cloud (Global Field Marketing Manager, Developer Ecosystem), Switch (Senior Field Marketing Manager at a full-service creative agency and production house, where I led B2B and B2C campaigns).
 
 **Agency-side work** at world-renowned shops: Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team), On-Board Entertainment (the Facebook Community Boost Tour), A2 Squared, Motive Worldwide, Serotonin (Events Director, Robinhood, PayPal PYUSD developer activations, Crypto.com), and others.
 
@@ -61,6 +61,8 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 - Photos and recap films from these programs: [lfgamy.com/field-marketing](https://lfgamy.com/field-marketing/).
 - Built and led event teams of 5 to 10 plus agencies and vendors.
 - Set the global event strategy and budget at Eigen Labs, with one intake for every event request, required retros, and cost and results reported to leadership.
+- TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+- Local community partnerships: for Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
 - Ran developer ecosystem events and conference programs with Product, DevRel and Sales, including guest targeting and post-event follow-up.
 - Reported event-sourced pipeline in Salesforce and partnered with sales on post-event follow-up.
 - Own Dott end to end as founder: user conversations, specs, the build, billing and plans, docs, and the Zoom App Marketplace listing and launch.
@@ -100,7 +102,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 ## If you're hiring
 
-**I'm available now,** open to full-time, contract, and freelance roles. The lanes that fit, in order:
+**I'm available now,** open to full-time, contract, and freelance roles. Based in Las Vegas, NV. Open to remote, hybrid and onsite work, and open to moving for the right role. The lanes that fit, in order:
 
 1. **Community and developer community.** Owning the builder audience end to end: programs, channels, content, and adoption, with the credibility to sit with builders as a peer.
 2. **Events programs.** Hacker houses, hackathons, builder meetups, conferences, and Head of Events roles.
