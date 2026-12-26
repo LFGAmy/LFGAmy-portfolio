@@ -29,10 +29,9 @@ The throughline: she builds AI for event and community teams because she has don
 - [Home](/): Who Amy is, her numbers, what she can be hired for, where she has worked, GitHub activity, and a job-fit check
 - [Resume, events and field marketing](/resume/Amy_Mayernik_Resume_Events.pdf)
 - [Resume, community and developer relations](/resume/Amy_Mayernik_Resume_Community.pdf)
-- [How I work](/#about): How Amy plans events and works with teams
+- [How I run events](/#about): How Amy plans events and works with teams, and the system she sets up for an events team: one place for everything, request forms, AI agents and recaps
 - [Field marketing and events](/field-marketing/): Field notes from every program: what Amy owned, results from her own event retros, photos, and recap films from Coinbase, zkSync, Serotonin (Crypto.com, Robinhood), LFG Events and Eigen Labs, plus earlier tour and brand work
 - [The Vault](/#vault): 2025 hacker house series at Eigen Labs (Denver, Berlin, Buenos Aires), with films and photos from all three cities
-- [My event system](/#system): How Amy sets up an events team: one place for everything, request forms, AI agents and recaps
 - [How Amy runs a community](/community/): Support, moderation and safety, feedback to product, member recognition, launches and reporting at TypeSafe AI, plus Eigen Labs and zkSync community work
 - [DevRel and community](/devrel/): Recorded demos (Scoopday first version on Pinecone, Approve to act on Volcano, Byline, Dott), a one-minute lesson on camera about why AI can be wrong, written lessons, step-by-step guides, first-time-user notes, and results from Amy's developer programs
 - [AI tools and GitHub](/#portfolios): Public projects you can open (MCP server, Byline, Approve to act, Dead Tuples, event estimator), how Amy builds, and certifications
