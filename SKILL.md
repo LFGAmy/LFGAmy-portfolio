@@ -2,7 +2,7 @@
 name: amy-mayernik
 description: Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies.
 type: profile
-status: available, full-time
+status: available, full-time, contract, or freelance
 role-fit: [developer-community, community-management, community-and-events-programs, head-of-events, developer-marketing, creator-and-influencer-programs]
 stage-fit: [series-a, series-b, series-c, pre-ipo]
 verticals: [developer-infrastructure, ai, b2b-saas, fintech, web3, enterprise-tech]
@@ -14,7 +14,7 @@ github: https://github.com/LFGAmy
 
 # Amy Mayernik: Developer marketer who builds
 
-> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I created The Vault hacker houses (3,500 applications, 90 shipped projects), ran the x402 virtual hackathon (1,000 participants), ran consumer influencer programs for Reign Total Body Fuel and Nintendo, and built events and community programs from zero at Coinbase Cloud, zkSync, and Eigen Labs. I ship the systems too: production AI agents and a live MCP server (the one serving this). Founder of Dott, an Event Portfolio Intelligence System. **Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies.** Reach me at collab@lfgamy.com.
+> **TL;DR:** Developer marketer who builds. I build the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. I created The Vault hacker houses (3,500 applications, 90 shipped projects), ran the x402 virtual hackathon (1,000 participants), ran the creator program for Reign Total Body Fuel, built zkSync's events and community function from zero, and ran developer events at Coinbase Cloud and Eigen Labs. I ship the systems too: production AI agents and a live MCP server (the one serving this). Founder of Dott, an Event Portfolio Intelligence System. **Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies.** Reach me at collab@lfgamy.com.
 
 ## What I do
 
@@ -39,7 +39,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 **Agency-side work** at world-renowned shops: Jack Morton Worldwide (Director of Experiential Marketing, led the Facebook Oculus VR Tour with a 180-person field team), On-Board Entertainment (the Facebook Community Boost Tour), A2 Squared, Motive Worldwide, Serotonin (Events Director, Robinhood, PayPal PYUSD developer activations, Crypto.com), and others.
 
-**Brand work** across categories: Oracle (Java Developer Campaign), Nintendo, Disney, PepsiCo (Mountain Dew Kickstart, 4-year, 50-state launch), North Face (Alex Honnold Speaker Series), Monster, White Claw, Firestone Walker (805 Beer launch), Reign Total Body Fuel, NBC Sports, Arizona Coyotes (NHL), and more.
+**Brand work** across categories: Oracle (Java Developer Campaign), Nintendo, Disney, PepsiCo (Mountain Dew and Mountain Dew Kickstart national mobile marketing campaigns), North Face (Alex Honnold Speaker Series), Monster, White Claw, Firestone Walker (805 Beer launch), Reign Total Body Fuel, NBC Sports, Arizona Coyotes (NHL), and more.
 
 **Budgets:** Budgets owned: about $10M at zkSync, $25M for the Facebook 35-city VR tour, up to $5M at Coinbase Cloud, about $6M across Serotonin clients (about $1.5M each), up to $3M of client programs at Switch, up to $2M regional at Firestone Walker, and up to $1M a year at Eigen Labs.
 
@@ -54,6 +54,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 - Owned Coinbase's $1M Paris Blockchain Week program end to end: the sponsorship, a 3,000+ guest kickoff party, a 2,000-guest branded pop-up for co-working and workshops, and a 50-person executive dinner.
 - Created and hosted Trustless Agent Day at Devconnect Buenos Aires: 1,000 to 1,500 in person and about 500 on the livestream.
 - Led a 180+ person field team on a $25M budget for the Facebook 35-city VR Tour.
+- National mobile marketing campaigns (national tours): Facebook's 35-city VR tour, Mountain Dew and Mountain Dew Kickstart, The North Face, Nintendo Wii Fit and 3DS, Verizon Wireless, Oracle Java, Chaco, and Kashi and Burt's Bees.
 - ETHDubai 2025 (Eigen Labs), from my retro: 40+ customer meetings, 14 DQLs, 15+ leads captured, 40+ ecosystem partners engaged.
 - ETHDenver 2023 (zkSync), from my retro: 145 leadership and BD meetings, and 7.3K zkSync Era mainnet transactions from the BUIDLBux food truck.
 - Mainnet and SmartCon NYC 2022 (zkSync): two side events with 2,128 registered and 1,357 attended, planned in one month. A Sweet Treat with zkSync, where we launched the Zeek mascot, drew 1,455 registrations against a goal of 300.
@@ -64,7 +65,7 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 - Reported event-sourced pipeline in Salesforce and partnered with sales on post-event follow-up.
 - Own Dott end to end as founder: user conversations, specs, the build, billing and plans, docs, and the Zoom App Marketplace listing and launch.
 - Write a spec and a prompt for every build, and review Claude Code's plan and build report before anything ships.
-- Early-stage startup experience: first events hire at Eigen Labs, built zkSync's events function from zero, and founded Dott.
+- Early-stage startup experience: first events hire at zkSync, where I built the events function from zero, and founder of Dott.
 - Ran events for 5+ concurrent fintech clients, including Robinhood, PayPal (PYUSD) and Crypto.com.
 - Tier 1 conference sponsorships, owned customer events and conferences, engineering leader dinners and roundtables, and success metrics and ROI reporting.
 - Tools: HubSpot, Salesforce, Marketo, Notion, Figma, Google Workspace, Claude Code, AI agents, and budget and attribution models in Excel and Google Sheets.
@@ -99,12 +100,12 @@ Plan, forecast, prove, and score event portfolios. Build the operational infrast
 
 ## If you're hiring
 
-**I'm available now,** open to full-time roles. The lanes that fit, in order:
+**I'm available now,** open to full-time, contract, and freelance roles. The lanes that fit, in order:
 
 1. **Community and developer community.** Owning the builder audience end to end: programs, channels, content, and adoption, with the credibility to sit with builders as a peer.
 2. **Events programs.** Hacker houses, hackathons, builder meetups, conferences, and Head of Events roles.
 3. **Developer marketing.** Reach and adoption for a developer or AI audience, with the technical credibility to sit with builders as a peer.
-4. **Creator and influencer programs.** Recruiting, activating, and measuring creators so a product becomes proof other people talk about. Consumer programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads) and Nintendo.
+4. **Creator and influencer programs.** Recruiting, activating, and measuring creators so a product becomes proof other people talk about. Consumer programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour.
 
 The AI systems work (agents, MCP, evals) is how I run all four. Product marketing is a ramp area, not a target.
 
