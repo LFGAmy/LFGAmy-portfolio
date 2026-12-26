@@ -3740,6 +3740,9 @@
 .gt.p{background:#FFD5E5}.gt.y{background:#FFEC8A}.gt.b{background:#DDF0F7}.gt.o{background:#FFDCC2}
 .hm{margin:0 0 26px}.hm-foot b{color:var(--charcoal)}.hm-live{margin:0 8px 0 0}
 .askbox{margin:0 0 54px}
+.certs{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:12px}
+.certs li{margin:0;background:#fff;border:2px dashed #F0689D;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.4;color:#55504a}
+.certs b{display:block;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16.5px;line-height:1.25;color:var(--charcoal);margin-bottom:2px}
 .askbox .bp-chips{margin-top:14px}
 .talk{background:#fff;border:2px solid var(--charcoal);border-radius:18px;padding:26px 28px;box-shadow:5px 5px 0 #FFD93D}
 .talk h2{margin:0 0 6px!important}.talk p{margin:0}
@@ -3760,7 +3763,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
  .hero2 .lead{font-size:19px}
  .nums,.gh-stats,.factrow{grid-template-columns:repeat(2,minmax(0,1fr))}
  .lanes,.repos{grid-template-columns:minmax(0,1fr)}.hps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
- .jobs a{grid-template-columns:minmax(0,1fr);gap:2px}
+ .jobs a{grid-template-columns:minmax(0,1fr);gap:2px} .certs{grid-template-columns:minmax(0,1fr)}
  .bp-body,.bp-head{padding-left:16px;padding-right:16px}.hm{padding:16px}
 }
 </style>
@@ -3777,7 +3780,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
           </div>
           <p class="alt-res">Hiring for community or developer relations? <a href="/resume/Amy_Mayernik_Resume_Community.pdf" target="_blank" rel="noopener">See my one-page version</a>.</p>
         </div>
-        <figure class="me-pol"><img src="images/home/amy.jpg" alt="Amy Mayernik smiling in a blue Vault hoodie in Denver" width="933" height="1148"><figcaption>Me in my Vault hoodie, Denver</figcaption></figure>
+        <figure class="me-pol"><img src="images/home/amy-bright.jpg" alt="Amy Mayernik smiling in a blue Vault hoodie in Denver" width="933" height="1148"><figcaption>Me in my Vault hoodie, Denver</figcaption></figure>
       </div>
 
       <div class="nums">
@@ -3810,7 +3813,12 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
   <div class="hm-scroll" tabindex="0" role="region" aria-label="GitHub activity by day"><div id="hmGrid"></div></div>
   <div class="hm-foot"><span class="hm-live">live</span> Busiest day: <b id="hmPeak">530, May 21</b>. Mostly TypeScript. <a href="https://github.com/LFGAmy" target="_blank" rel="noopener">See my GitHub</a></div>
 </div>
-      <p class="more-link"><a href="#portfolios" data-go="portfolios">See my projects and AI tools →</a></p>
+      <ul class="certs" aria-label="Certifications">
+        <li><b>Agent Engineering</b>Profound, advanced</li>
+        <li><b>Marketing Engineering</b>Profound</li>
+        <li><b>Agent Skills, Subagents, AI Fluency, AI Capabilities</b>Anthropic Academy, four certificates</li>
+      </ul>
+      <p class="more-link"><a href="#portfolios" data-go="portfolios">See my projects and certifications →</a></p>
 
       <h2>Ask my AI if I fit your job</h2>
       <p>Paste your job description. It answers from my real work history and tells you where I'd need time to learn.</p>
@@ -4658,10 +4666,10 @@ document.querySelectorAll('[data-vf]').forEach(function(b){b.addEventListener('c
     var STAMPS=[
       {issuer:"PROFOUND", title:["Agent","Engineering"], tint:PINKW, ring:PINK, ink:PINK, cap:"Profound"},
       {issuer:"PROFOUND", title:["Marketing","Engineering"], tint:YELP, ring:ORANGE, ink:ORANGE, cap:"Profound"},
-      {issuer:"ANTHROPIC ACADEMY", title:["Building","Agents"], tint:BLUEL, ring:BLUE, ink:BLUE, cap:"Anthropic Academy"},
+      {issuer:"ANTHROPIC ACADEMY", title:["Agent","Skills"], tint:BLUEL, ring:BLUE, ink:BLUE, cap:"Anthropic Academy"},
       {issuer:"ANTHROPIC ACADEMY", title:["Subagents"], tint:PINKW, ring:PINK, ink:PINK, cap:"Anthropic Academy"},
       {issuer:"ANTHROPIC ACADEMY", title:["AI","Fluency"], tint:YELP, ring:ORANGE, ink:ORANGE, cap:"Anthropic Academy"},
-      {issuer:"ANTHROPIC ACADEMY", title:["Model","Capabilities"], tint:BLUEL, ring:BLUE, ink:BLUE, cap:"Anthropic Academy"}
+      {issuer:"ANTHROPIC ACADEMY", title:["AI","Capabilities"], tint:BLUEL, ring:BLUE, ink:BLUE, cap:"Anthropic Academy"}
     ];
     var CX=90, CY=88, R=68;
     function P(x,y){return x.toFixed(2)+" "+y.toFixed(2);}
