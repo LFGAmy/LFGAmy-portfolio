@@ -33,6 +33,7 @@ The throughline: she builds AI for event and community teams because she has don
 - [Field marketing and events](/field-marketing/): Field notes from every program: what Amy owned, results from her own event retros, photos, and recap films from Coinbase, zkSync, Serotonin (Crypto.com, Robinhood), LFG Events and Eigen Labs, plus earlier tour and brand work
 - [The Vault](/#vault): 2025 hacker house series at Eigen Labs (Denver, Berlin, Buenos Aires), with films and photos from all three cities
 - [My event system](/#system): How Amy sets up an events team: one place for everything, request forms, AI agents and recaps
+- [Developer relations](/#devrel): Recorded demos (Scoopday first version on Pinecone, Approve to act on Volcano, Byline, Dott), a one-minute lesson on camera about why AI can be wrong, written lessons, step-by-step guides, first-time-user notes, and results from Amy's developer programs
 - [AI tools and GitHub](/#portfolios): Public projects you can open (MCP server, Byline, Approve to act, Dead Tuples, event estimator), how Amy builds, and certifications
 - [Event estimator](/event-estimator/): A free, live tool Amy built for event hosts. Pick a format and what the event is for (community, developer adoption or pipeline), forecast before the event, score after
 - [Dott](/#dott): The AI-native Event Portfolio Intelligence System Amy is building (Plan, Forecast, Prove, Score)

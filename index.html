@@ -3559,6 +3559,7 @@
         <li><a href="/field-marketing/">Field marketing &amp; events</a></li>
         <li><a data-page="vault" href="#vault">The Vault hacker houses</a></li>
         <li><a data-page="system" href="#system">My event system</a></li>
+        <li><a data-page="devrel" href="#devrel">Developer relations</a></li>
     </ul></div>
     <div class="nav-group"><div class="nav-group-title">🛠 What I build</div><ul>
         <li><a data-page="portfolios" href="#portfolios">AI tools &amp; GitHub</a></li>
@@ -3710,6 +3711,7 @@
 .me-pol{background:#fff;padding:12px 12px 0;box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 34px rgba(80,50,30,.2);transform:rotate(2.2deg);position:relative;margin:0}
 .me-pol::before{content:"";position:absolute;top:-13px;left:50%;width:96px;height:27px;margin-left:-48px;background:rgba(248,160,194,.75);transform:rotate(-4deg);z-index:1}
 .me-pol img{display:block;width:100%;height:auto}
+.talk-pic{display:flex;align-items:center;gap:36px}.talk-pol{flex:0 0 210px;transform:rotate(-2.2deg)}.talk-txt{min-width:0}@media(max-width:700px){.talk-pic{flex-direction:column;align-items:flex-start;gap:24px}.talk-pic .talk-pol{flex:none;width:210px;margin:14px auto 0}}
 .me-pol figcaption{font-family:'Caveat',cursive;font-weight:700;font-size:23px;text-align:center;padding:8px 4px 12px;color:#333}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 52px}
 .num{background:#fff;border:2px solid var(--charcoal);border-radius:16px;padding:14px;font-size:14px;line-height:1.35;color:#55504a;box-shadow:4px 4px 0 var(--c)}
@@ -3740,6 +3742,17 @@
 .gt.p{background:#FFD5E5}.gt.y{background:#FFEC8A}.gt.b{background:#DDF0F7}.gt.o{background:#FFDCC2}
 .hm{margin:0 0 26px}.hm-foot b{color:var(--charcoal)}.hm-live{margin:0 8px 0 0}
 .askbox{margin:0 0 54px}
+.demos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 48px}
+.demos figure{margin:0;background:#fff;border:2px solid var(--charcoal);border-radius:14px;overflow:hidden;box-shadow:4px 4px 0 #F8A0C2;display:flex;flex-direction:column}
+.demos figure+figure{box-shadow:4px 4px 0 #6BB5D6}
+.demos video{display:block;width:100%;aspect-ratio:16/10;object-fit:contain;background:#1a1a1a;border-bottom:2px solid var(--charcoal)}
+.demos .dott video{background:#14110d}
+.teach{display:grid;grid-template-columns:270px 1fr;gap:26px;margin:0 0 48px;align-items:start}
+.teach video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#1a1a1a;border:2px solid var(--charcoal);border-radius:14px;box-shadow:4px 4px 0 #FFD93D}
+.teach h3{margin:0 0 6px}.teach .repos{grid-template-columns:1fr;margin:16px 0 0;gap:12px}.teach .lane{padding:16px 18px}
+@media(min-width:1081px){.repos.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.demos figcaption{padding:18px 20px 20px}.demos h3{margin:0 0 8px;font-family:'Fredoka',sans-serif;font-weight:600;font-size:20px;color:var(--charcoal)}
+.demos p{margin:0 0 8px;font-size:15px;line-height:1.5}.demos .dl{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:600}.demos .len{font-size:13.5px;color:#55504a}
 .says{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 18px}
 .says figure{margin:0;background:#fff;border:2px solid var(--charcoal);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:4px 4px 0 #F8A0C2}
 .says figure:nth-child(2){box-shadow:4px 4px 0 #FF8A47}.says figure:nth-child(3){box-shadow:4px 4px 0 #6BB5D6}.says figure:nth-child(4){box-shadow:4px 4px 0 #FFD93D}
@@ -3770,7 +3783,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
  .hero2 .lead{font-size:19px}
  .nums,.gh-stats,.factrow{grid-template-columns:repeat(2,minmax(0,1fr))}
  .lanes,.repos{grid-template-columns:minmax(0,1fr)}.hps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
- .jobs a{grid-template-columns:minmax(0,1fr);gap:2px} .certs,.says{grid-template-columns:minmax(0,1fr)}
+ .jobs a{grid-template-columns:minmax(0,1fr);gap:2px} .certs,.says,.demos,.teach{grid-template-columns:minmax(0,1fr)} .teach video{max-width:300px;margin:0 auto}
  .bp-body,.bp-head{padding-left:16px;padding-right:16px}.hm{padding:16px}
 }
 </style>
@@ -3798,7 +3811,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
       </div>
 
       <h2>What are you hiring for?</h2>
-      <div class="lanes"><a class="lane" href="/field-marketing/"><span class="ic" aria-hidden="true">🎪</span><h3>Field marketing and events</h3><p>Conferences, executive dinners, side events and booths, planned with Sales. 145 leadership and business development meetings at one ETHDenver.</p><span class="go">See the events →</span></a><a class="lane" href="/field-marketing/#typesafe"><span class="ic" aria-hidden="true">💬</span><h3>Developer community</h3><p>Managed a 114,000-member developer community at TypeSafe AI through a product launch: support, moderation and member recognition.</p><span class="go">See the community work →</span></a><a class="lane" href="#vault" data-go="vault"><span class="ic" aria-hidden="true">🏠</span><h3>Hacker houses and hackathons</h3><p>Hacker houses since 2022. The Vault had 120 builders ship 90 projects. A virtual hackathon brought 1,000 people and 350 submissions.</p><span class="go">Read The Vault story →</span></a><a class="lane" href="/field-marketing/#reign"><span class="ic" aria-hidden="true">🎥</span><h3>Creator programs</h3><p>About 500 creators in 20 markets for Reign, plus about 10 well-known athletes and influencers for brand ads.</p><span class="go">See the Reign program →</span></a><a class="lane" href="/field-marketing/#fbvr"><span class="ic" aria-hidden="true">🚚</span><h3>National mobile marketing campaigns</h3><p>National tours for Facebook, Mountain Dew, Nintendo and The North Face. 35 stops and a 180+ person field team for Facebook VR.</p><span class="go">See the tours →</span></a><a class="lane" href="/field-marketing/#region"><span class="ic" aria-hidden="true">🤝</span><h3>Local community partnerships</h3><p>Fire and police stations, gyms, colleges and races in Phoenix for Reign. One major event a quarter in each of four states for 805 Beer.</p><span class="go">See the regional work →</span></a><a class="lane" href="#portfolios" data-go="portfolios"><span class="ic" aria-hidden="true">📚</span><h3>Developer education</h3><p>Led a plain-language book on zero-knowledge proofs. I also publish open source recipes, demos and first-time-user notes.</p><span class="go">See what I publish →</span></a><a class="lane" href="#system" data-go="system"><span class="ic" aria-hidden="true">🤖</span><h3>AI systems for marketing teams</h3><p>Built the AI agent system my Eigen Labs team ran events on: intake, routing, planning and recaps.</p><span class="go">See how it works →</span></a></div>
+      <div class="lanes"><a class="lane" href="/field-marketing/"><span class="ic" aria-hidden="true">🎪</span><h3>Field marketing and events</h3><p>Conferences, executive dinners, side events and booths, planned with Sales. 145 leadership and business development meetings at one ETHDenver.</p><span class="go">See the events →</span></a><a class="lane" href="/field-marketing/#typesafe"><span class="ic" aria-hidden="true">💬</span><h3>Developer community</h3><p>Managed a 114,000-member developer community at TypeSafe AI through a product launch: support, moderation and member recognition.</p><span class="go">See the community work →</span></a><a class="lane" href="#vault" data-go="vault"><span class="ic" aria-hidden="true">🏠</span><h3>Hacker houses and hackathons</h3><p>Hacker houses since 2022. The Vault had 120 builders ship 90 projects. A virtual hackathon brought 1,000 people and 350 submissions.</p><span class="go">Read The Vault story →</span></a><a class="lane" href="/field-marketing/#reign"><span class="ic" aria-hidden="true">🎥</span><h3>Creator programs</h3><p>About 500 creators in 20 markets for Reign, plus about 10 well-known athletes and influencers for brand ads.</p><span class="go">See the Reign program →</span></a><a class="lane" href="/field-marketing/#fbvr"><span class="ic" aria-hidden="true">🚚</span><h3>National mobile marketing campaigns</h3><p>National tours for Facebook, Mountain Dew, Nintendo and The North Face. 35 stops and a 180+ person field team for Facebook VR.</p><span class="go">See the tours →</span></a><a class="lane" href="/field-marketing/#region"><span class="ic" aria-hidden="true">🤝</span><h3>Local community partnerships</h3><p>Fire and police stations, gyms, colleges and races in Phoenix for Reign. One major event a quarter in each of four states for 805 Beer.</p><span class="go">See the regional work →</span></a><a class="lane" href="#devrel" data-go="devrel"><span class="ic" aria-hidden="true">📚</span><h3>Developer education</h3><p>Led a plain-language book on zero-knowledge proofs. I also publish demos, step-by-step guides and short AI lessons.</p><span class="go">Watch the demos →</span></a><a class="lane" href="#system" data-go="system"><span class="ic" aria-hidden="true">🤖</span><h3>AI systems for marketing teams</h3><p>Built the AI agent system my Eigen Labs team ran events on: intake, routing, planning and recaps.</p><span class="go">See how it works →</span></a></div>
 
       <h2>What people say</h2>
       <div class="says">
@@ -3834,7 +3847,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
         <li><b>Marketing Engineering</b>Profound</li>
         <li><b>Agent Skills, Subagents, AI Fluency, AI Capabilities</b>Anthropic Academy, four certificates</li>
       </ul>
-      <p class="more-link"><a href="#portfolios" data-go="portfolios">See my projects and certifications →</a></p>
+      <p class="more-link"><a href="#devrel" data-go="devrel">Watch my demos →</a> &nbsp; <a href="#portfolios" data-go="portfolios">See my projects →</a></p>
 
       <h2>Ask my AI if I fit your job</h2>
       <p>Paste your job description. It answers from my real work history and tells you where I'd need time to learn.</p>
@@ -3855,9 +3868,12 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
     </div>
     <div class="bp-chips" id="bpchips"></div></div><p style="margin-top:14px">Or add <code>mcp.lfgamy.com</code> as a connector in Claude.</p></div></details>
 
-      <div class="talk">
+      <div class="talk talk-pic">
+        <figure class="me-pol talk-pol"><img src="images/home/amy-bows.jpg" alt="Amy Mayernik smiling, wearing two light blue bows in her hair" loading="lazy" width="720" height="960"><figcaption>Say hi!</figcaption></figure>
+        <div class="talk-txt">
         <h2>Let's talk</h2>
         <p>Email <a href="mailto:collab@lfgamy.com">collab@lfgamy.com</a>, <a href="https://calendly.com/lfgamy/30min" target="_blank" rel="noopener">book 30 minutes</a> or message me on <a href="https://www.linkedin.com/in/amymayernik" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
       </div>
     </section>
 
@@ -4488,12 +4504,51 @@ document.querySelectorAll('[data-vf]').forEach(function(b){b.addEventListener('c
       <p class="more-link"><a href="#portfolios" data-go="portfolios">See the other AI tools I've built →</a></p>
     </section>
 
+    <!-- DEVELOPER RELATIONS -->
+    <section id="devrel" class="page">
+      <div class="page-hero">
+        <h1 class="page-title">Developer relations</h1>
+        <p class="page-description">I build with a product, show how it works, and tell the team what got in my way. Then I bring developers together to build with it too.</p>
+      </div>
+      <h2>Watch my demos</h2>
+      <div class="demos"><figure><video controls playsinline preload="none" poster="images/demos/scoopday-first-version.jpg" aria-label="Scoopday, first version demo"><source src="images/demos/scoopday-first-version.mp4" type="video/mp4"></video><figcaption><h3>Scoopday, first version</h3><p><b>The problem:</b> community teams miss follow-ups, and the same question gets asked again and again.</p><p><b>What you'll see:</b> a weekly report that finds what's unanswered and drafts the reply, with a source for every line. Built on Pinecone and Claude. The communities are invented.</p><span class="len">1 min 27 sec, captions, no sound</span></figcaption></figure><figure><video controls playsinline preload="none" poster="images/demos/approve-to-act.jpg" aria-label="Approve to act demo"><source src="images/demos/approve-to-act.mp4" type="video/mp4"></video><figcaption><h3>Approve to act</h3><p><b>The problem:</b> an AI agent shouldn't send an email about money without asking first.</p><p><b>What you'll see:</b> the agent stops and waits, I approve it, and then it sends. Built on Volcano in one evening.</p><p class="dl"><a href="https://6d15babd-0568-426f-a24b-91fa5b195bde.frontends.volcano.run/" target="_blank" rel="noopener">Try it</a><a href="https://github.com/LFGAmy/volcano-approve-to-act" target="_blank" rel="noopener">See the code</a></p><span class="len">48 sec, no sound</span></figcaption></figure><figure><video controls playsinline preload="none" poster="images/demos/byline.jpg" aria-label="Byline demo"><source src="images/demos/byline.mp4" type="video/mp4"></video><figcaption><h3>Byline</h3><p><b>The problem:</b> once you send a PDF, you don't know where it goes.</p><p><b>What you'll see:</b> a document that carries the reader's name, tells you when it's opened, and locks when it's private.</p><p class="dl"><a href="https://byline.lfgamy.com/?for=Your%20Name" target="_blank" rel="noopener">Try it</a><a href="https://github.com/LFGAmy/byline" target="_blank" rel="noopener">See the code</a></p><span class="len">34 sec, captions, no sound</span></figcaption></figure><figure><video controls playsinline preload="none" poster="images/demos/dott.jpg" aria-label="Dott demo"><source src="images/demos/dott.mp4" type="video/mp4"></video><figcaption><h3>Dott</h3><p><b>The problem:</b> after an event, it's hard to say if it was worth the money.</p><p><b>What you'll see:</b> an event portfolio, one event's score, and the recap it makes. Shown with test events.</p><p class="dl"><a href="https://usedott.com" target="_blank" rel="noopener">Visit Dott</a></p><span class="len">16 sec, no sound</span></figcaption></figure></div>
+
+      <h2>How I teach</h2>
+      <div class="teach">
+        <video controls playsinline preload="none" poster="images/demos/lesson-grounding.jpg" aria-label="Amy explains how AI knows things and why it is sometimes wrong"><source src="images/demos/lesson-grounding.mp4" type="video/mp4"></video>
+        <div>
+          <h3>How does your AI know things?</h3>
+          <p>A one-minute lesson on why AI makes things up, and how to check it. It's from Cute &amp; Coded, my series for people who are new to AI.</p>
+          <div class="repos">
+            <a class="lane" href="https://github.com/LFGAmy/cute-and-coded" target="_blank" rel="noopener"><h3>Five written lessons</h3><p>What an LLM is, tokens, prompts, grounding, and setting up your AI.</p><span class="go">Read the lessons →</span></a>
+            <a class="lane" href="https://eli5.zksync.io" target="_blank" rel="noopener"><h3>Zero-Knowledge Proofs, Explained Like You're 5</h3><p>A zkSync book. I led the project and the creative.</p><span class="go">Read the book →</span></a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Guides you can follow</h2>
+      <div class="repos three">
+        <a class="lane" href="https://github.com/LFGAmy/volcano-approve-to-act/blob/main/RECIPE.md" target="_blank" rel="noopener"><h3>Make an AI agent ask first</h3><p>Step by step, with the code and the prompt I used.</p><span class="go">Follow the guide →</span></a>
+        <a class="lane" href="https://github.com/LFGAmy/byline/blob/main/docs/SETUP.md" target="_blank" rel="noopener"><h3>Set up Byline without a terminal</h3><p>Deploy it, add your PDF, and send your first link.</p><span class="go">Follow the guide →</span></a>
+        <a class="lane" href="https://github.com/LFGAmy/volcano-approve-to-act/blob/main/FEEDBACK.md" target="_blank" rel="noopener"><h3>What tripped me up on Volcano</h3><p>My notes as a first-time user: what I ran, what happened, and what would fix it.</p><span class="go">Read my notes →</span></a>
+      </div>
+
+      <h2>Developers in my programs</h2>
+      <div class="repos three">
+        <a class="lane" href="#vault" data-go="vault"><h3>90 projects shipped</h3><p>By 120 builders at The Vault, my hacker house series for Eigen Labs.</p><span class="go">Read the story →</span></a>
+        <a class="lane" href="/field-marketing/#eigen"><h3>350 hackathon submissions</h3><p>From 1,000 people in one virtual hackathon.</p><span class="go">See the program →</span></a>
+        <a class="lane" href="/field-marketing/#typesafe"><h3>A 114,000-member community</h3><p>I managed support, moderation and feedback to the product team through a launch at TypeSafe AI.</p><span class="go">See the work →</span></a>
+      </div>
+      <p class="more-link"><a href="/resume/Amy_Mayernik_Resume_Community.pdf" target="_blank" rel="noopener">See my community and developer relations resume →</a></p>
+    </section>
+
     <!-- WHAT I'M BUILDING FOR ME -->
     <section id="portfolios" class="page">
       <div class="page-hero">
         <h1 class="page-title">AI tools &amp; GitHub</h1>
         <p class="page-description">I design, build and ship my own software with Claude Code. These are the ones you can open and try.</p>
       </div>
+      <p class="more-link"><a href="#devrel" data-go="devrel">Watch short demos of these →</a></p>
       <h2>Projects you can open</h2>
       <div class="repos"><a class="lane" href="https://github.com/LFGAmy/LFGAmy-mcp" target="_blank" rel="noopener"><h3>My live MCP server</h3><p>Ask it about my work or paste a job description. TypeScript, with tests that check its answers.</p><span class="go">See the code →</span></a><a class="lane" href="https://github.com/LFGAmy/byline" target="_blank" rel="noopener"><h3>Byline</h3><p>Share a deck or PDF as a view-only link on your own domain, and get an email when it's opened. Open source.</p><span class="go">See the code →</span></a><a class="lane" href="https://github.com/LFGAmy/volcano-approve-to-act" target="_blank" rel="noopener"><h3>Approve to act</h3><p>An AI agent writes an email and waits for a person to approve it. Live demo, recipe and first-time-user notes.</p><span class="go">See the code →</span></a><a class="lane" href="https://github.com/LFGAmy/dead-tuples" target="_blank" rel="noopener"><h3>Dead Tuples</h3><p>A Postgres game I made for the Supabase Select conference badge, in MicroPython.</p><span class="go">See the code →</span></a><a class="lane" href="/event-estimator/"><h3>Event estimator</h3><p>A free tool to plan an event's goal and budget before you spend anything.</p><span class="go">Try it →</span></a><a class="lane" href="https://eli5.zksync.io" target="_blank" rel="noopener"><h3>Zero-Knowledge Proofs, Explained Like You're 5</h3><p>A zkSync book. I led the project and the creative.</p><span class="go">Read it →</span></a></div>
 
