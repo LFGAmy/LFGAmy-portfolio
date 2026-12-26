@@ -9,6 +9,9 @@ The portfolio of Amy Mayernik, developer marketer who builds. I build the commun
 | Path | What it is |
 |---|---|
 | `index.html` | The site: case studies, The Vault, the system behind the events, and a live terminal wired to my MCP server |
+| `field-marketing/` | Field notes from my event programs: what I owned, results, photos and recap films |
+| `devrel/`, `community/` | Short links to my demos and to how I run a community |
+| `resume/` | My resumes: events and field marketing, community and developer relations |
 | `event-estimator/` | A free tool to forecast an event before you spend on it: cost per attendee, cost per outcome, and whether you'll hit your target |
 | `llms.txt` | A plain-text summary of the site for AI agents and answer engines |
 | `SKILL.md` | My profile in the open SKILL.md format, for agents sourcing candidates |

@@ -1,6 +1,6 @@
 # Amy Mayernik · LFGAmy Portfolio
 
-> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Creator program for Reign Total Body Fuel (about 500 creators across 20 markets), and creator outreach on a Nintendo Wii Fit tour. Built zkSync's events and community function from zero, and ran developer events at Coinbase Cloud and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (the one serving this) that reasons about role fit on demand.
+> Developer marketer who builds. Amy builds the communities, creator programs, and events that get AI and developer tools adopted, and the AI systems that run them. Created The Vault hacker houses (3,500 applications, 90 shipped projects) and ran the x402 virtual hackathon (1,000 participants). Creator program for Reign Total Body Fuel (about 500 creators across 20 markets), and creator outreach on a Nintendo Wii Fit tour. Built zkSync's events and community function from zero, and ran developer events at Coinbase Cloud and Eigen Labs. Founder of Dott, an Event Portfolio Intelligence System. Open to community, events, developer relations, developer advocacy, developer marketing, and creator program roles at AI and developer tool companies. Ships production AI agents and a live MCP server (mcp.lfgamy.com) that reasons about role fit on demand.
 
 ## About this site
 
@@ -20,7 +20,7 @@ Then book time directly at `https://calendly.com/lfgamy/30min`. For anything els
 Amy works at the intersection of two things most people keep separate:
 
 1. **Developer marketer who builds (community, creators, events)**: owns the developer audience end to end: community, creator programs, events, and adoption, plus the AI systems that make it measurable. Ran consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour. Built and ran developer community and events at Coinbase Cloud, zkSync / Matter Labs, and Eigen Labs, with agency-side brand production (Jack Morton: Facebook's 35-city VR tour, 180+ staff).
-2. **Builds the systems**: ships production AI agents (an AI agent system for event operations at Eigen Labs), a live MCP server (this one), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
+2. **Builds the systems**: ships production AI agents (an AI agent system for event operations at Eigen Labs), a live MCP server (mcp.lfgamy.com), and a version-controlled library of skills that real operators use, all measured for adoption and impact. Founder of Dott, an Event Portfolio Intelligence System architected on a multi-layer Claude pipeline.
 
 The throughline: she builds AI for event and community teams because she has done the manual version of that work herself.
 
@@ -33,10 +33,21 @@ The throughline: she builds AI for event and community teams because she has don
 - [Field marketing and events](/field-marketing/): Field notes from every program: what Amy owned, results from her own event retros, photos, and recap films from Coinbase, zkSync, Serotonin (Crypto.com, Robinhood), LFG Events and Eigen Labs, plus earlier tour and brand work
 - [The Vault](/#vault): 2025 hacker house series at Eigen Labs (Denver, Berlin, Buenos Aires), with films and photos from all three cities
 - [My event system](/#system): How Amy sets up an events team: one place for everything, request forms, AI agents and recaps
-- [Developer relations](/#devrel): Recorded demos (Scoopday first version on Pinecone, Approve to act on Volcano, Byline, Dott), a one-minute lesson on camera about why AI can be wrong, written lessons, step-by-step guides, first-time-user notes, and results from Amy's developer programs
+- [How Amy runs a community](/community/): Support, moderation and safety, feedback to product, member recognition, launches and reporting at TypeSafe AI, plus Eigen Labs and zkSync community work
+- [DevRel and community](/devrel/): Recorded demos (Scoopday first version on Pinecone, Approve to act on Volcano, Byline, Dott), a one-minute lesson on camera about why AI can be wrong, written lessons, step-by-step guides, first-time-user notes, and results from Amy's developer programs
 - [AI tools and GitHub](/#portfolios): Public projects you can open (MCP server, Byline, Approve to act, Dead Tuples, event estimator), how Amy builds, and certifications
 - [Event estimator](/event-estimator/): A free, live tool Amy built for event hosts. Pick a format and what the event is for (community, developer adoption or pipeline), forecast before the event, score after
 - [Dott](/#dott): The AI-native Event Portfolio Intelligence System Amy is building (Plan, Forecast, Prove, Score)
+
+## Demos and guides
+
+Recorded demos, all on [the DevRel and community page](/devrel/):
+
+- Scoopday, first version: finds unanswered questions in a community, groups the repeats and drafts the reply. Built on Pinecone and Claude. Shown with invented communities.
+- Approve to act: an AI agent that asks before it sends. Built on Volcano. [Code](https://github.com/LFGAmy/volcano-approve-to-act) · [Step-by-step guide](https://github.com/LFGAmy/volcano-approve-to-act/blob/main/RECIPE.md) · [First-time-user notes](https://github.com/LFGAmy/volcano-approve-to-act/blob/main/FEEDBACK.md)
+- Byline: shares a document as a page that carries the reader's name. [Live example](https://byline.lfgamy.com/?for=Your%20Name) · [Code](https://github.com/LFGAmy/byline) · [Setup guide](https://github.com/LFGAmy/byline/blob/main/docs/SETUP.md)
+- Dott: an event portfolio, one event's score and its recap. Shown with test events.
+- A one-minute lesson on camera about why AI makes things up, and [five written lessons](https://github.com/LFGAmy/cute-and-coded).
 
 ## At a glance
 
@@ -57,7 +68,7 @@ The throughline: she builds AI for event and community teams because she has don
 
 **Community & creator programs:** developer community programs (The Vault hacker houses: 3,500 applications, 90 shipped projects, $50K to $100K budget per city, a team of 5 to 10 plus volunteers; x402 virtual hackathon: 1,000 participants; builder breakfasts); consumer creator programs for Reign Total Body Fuel (about 500 creators across 20 markets, plus about 10 major athletes and influencers for brand ads), and creator outreach on a Nintendo Wii Fit tour; studio and post-production work for Disney and TLC.
 
-**Community operations:** TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team.
+**Community operations:** TypeSafe AI, Community Consultant (contract), Oct to Nov 2026: ran community operations for a 114,000-member developer community on Discord through a product launch, including support standards, moderation and safety, the moderator team, member recognition, and the feedback path from members to the product team, which led to fixes. Wrote the community playbook, the moderation playbook and the support guide, and refreshed the rules and onboarding.
 
 **Local community partnerships:** For Reign Total Body Fuel in Phoenix, built partnerships with fire and police stations, gyms, trainers, races and college groups. For 805 Beer, ran one major event a quarter in each of four states (Arizona, Nevada, New Mexico and Texas) with regional sales teams, plus local sponsorships.
 

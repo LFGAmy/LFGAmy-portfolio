@@ -33,9 +33,6 @@ Disallow: /
 User-agent: Diffbot
 Disallow: /
 
-User-agent: PerplexityBot
-Disallow: /
-
 User-agent: Omgilibot
 Disallow: /
 
@@ -44,3 +41,9 @@ Disallow: /
 # answering "who is Amy Mayernik" can read this site and represent her accurately.
 
 Sitemap: https://lfgamy.com/sitemap.xml
+
+# AI search crawlers: they put pages in search answers.
+User-agent: PerplexityBot
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+Allow: /
