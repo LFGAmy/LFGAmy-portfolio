@@ -3740,6 +3740,13 @@
 .gt.p{background:#FFD5E5}.gt.y{background:#FFEC8A}.gt.b{background:#DDF0F7}.gt.o{background:#FFDCC2}
 .hm{margin:0 0 26px}.hm-foot b{color:var(--charcoal)}.hm-live{margin:0 8px 0 0}
 .askbox{margin:0 0 54px}
+.says{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 18px}
+.says figure{margin:0;background:#fff;border:2px solid var(--charcoal);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:4px 4px 0 #F8A0C2}
+.says figure:nth-child(2){box-shadow:4px 4px 0 #FF8A47}.says figure:nth-child(3){box-shadow:4px 4px 0 #6BB5D6}.says figure:nth-child(4){box-shadow:4px 4px 0 #FFD93D}
+.says blockquote{margin:0;padding:0;border:0;background:none;font-style:normal;font-size:16.5px;line-height:1.5;color:var(--charcoal)}
+.says figcaption{font-size:14px;line-height:1.4;color:#55504a}.says figcaption b{display:block;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16.5px;color:var(--charcoal)}
+.layout{background-color:#FFFAF2;background-image:radial-gradient(rgba(248,160,194,.22) 1.2px,transparent 1.8px),radial-gradient(rgba(166,221,240,.20) 1.2px,transparent 1.8px),radial-gradient(rgba(255,217,61,.16) 1px,transparent 1.5px),radial-gradient(rgba(0,0,0,.05) .8px,transparent 1.4px);background-size:30px 30px,40px 40px,50px 50px,18px 18px;background-position:0 0,15px 15px,25px 25px,0 0}
+main{background:none!important}
 .certs{list-style:none;padding:0;margin:0 0 22px;display:grid;grid-template-columns:1fr 1fr 1.7fr;gap:12px}
 .certs li{margin:0;background:#fff;border:2px dashed #F0689D;border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.4;color:#55504a}
 .certs b{display:block;font-family:'Fredoka',sans-serif;font-weight:600;font-size:16.5px;line-height:1.25;color:var(--charcoal);margin-bottom:2px}
@@ -3763,7 +3770,7 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
  .hero2 .lead{font-size:19px}
  .nums,.gh-stats,.factrow{grid-template-columns:repeat(2,minmax(0,1fr))}
  .lanes,.repos{grid-template-columns:minmax(0,1fr)}.hps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
- .jobs a{grid-template-columns:minmax(0,1fr);gap:2px} .certs{grid-template-columns:minmax(0,1fr)}
+ .jobs a{grid-template-columns:minmax(0,1fr);gap:2px} .certs,.says{grid-template-columns:minmax(0,1fr)}
  .bp-body,.bp-head{padding-left:16px;padding-right:16px}.hm{padding:16px}
 }
 </style>
@@ -3792,6 +3799,15 @@ main p a:not(.cta2),main .alt-res a{color:#B8501A;font-weight:700}
 
       <h2>What are you hiring for?</h2>
       <div class="lanes"><a class="lane" href="/field-marketing/"><span class="ic" aria-hidden="true">🎪</span><h3>Field marketing and events</h3><p>Conferences, executive dinners, side events and booths, planned with Sales. 145 leadership and business development meetings at one ETHDenver.</p><span class="go">See the events →</span></a><a class="lane" href="/field-marketing/#typesafe"><span class="ic" aria-hidden="true">💬</span><h3>Developer community</h3><p>Managed a 114,000-member developer community at TypeSafe AI through a product launch: support, moderation and member recognition.</p><span class="go">See the community work →</span></a><a class="lane" href="#vault" data-go="vault"><span class="ic" aria-hidden="true">🏠</span><h3>Hacker houses and hackathons</h3><p>Hacker houses since 2022. The Vault had 120 builders ship 90 projects. A virtual hackathon brought 1,000 people and 350 submissions.</p><span class="go">Read The Vault story →</span></a><a class="lane" href="/field-marketing/#reign"><span class="ic" aria-hidden="true">🎥</span><h3>Creator programs</h3><p>About 500 creators in 20 markets for Reign, plus about 10 well-known athletes and influencers for brand ads.</p><span class="go">See the Reign program →</span></a><a class="lane" href="/field-marketing/#fbvr"><span class="ic" aria-hidden="true">🚚</span><h3>National mobile marketing campaigns</h3><p>National tours for Facebook, Mountain Dew, Nintendo and The North Face. 35 stops and a 180+ person field team for Facebook VR.</p><span class="go">See the tours →</span></a><a class="lane" href="/field-marketing/#region"><span class="ic" aria-hidden="true">🤝</span><h3>Local community partnerships</h3><p>Fire and police stations, gyms, colleges and races in Phoenix for Reign. One major event a quarter in each of four states for 805 Beer.</p><span class="go">See the regional work →</span></a><a class="lane" href="#portfolios" data-go="portfolios"><span class="ic" aria-hidden="true">📚</span><h3>Developer education</h3><p>Led a plain-language book on zero-knowledge proofs. I also publish open source recipes, demos and first-time-user notes.</p><span class="go">See what I publish →</span></a><a class="lane" href="#system" data-go="system"><span class="ic" aria-hidden="true">🤖</span><h3>AI systems for marketing teams</h3><p>Built the AI agent system my Eigen Labs team ran events on: intake, routing, planning and recaps.</p><span class="go">See how it works →</span></a></div>
+
+      <h2>What people say</h2>
+      <div class="says">
+        <figure><blockquote>“She created a framework for how we evaluate our events' ROI, including a goal setting mechanism and retro system.”</blockquote><figcaption><b>Grace Hartley</b>Managed me at Eigen Labs</figcaption></figure>
+        <figure><blockquote>“The events were high-quality and Amy owned the end-to-end program (pre-event, during, and post-event campaigns).”</blockquote><figcaption><b>Sarah Khogyani Wolf</b>Managed me at Coinbase</figcaption></figure>
+        <figure><blockquote>“Amy’s creativity and ability to develop and organise large scale events with high ROI is second to none.”</blockquote><figcaption><b>Andrew Robinson</b>Institutional Sales &amp; Trading at Coinbase</figcaption></figure>
+        <figure><blockquote>“Her mentorship was invaluable to me, and I’m deeply grateful for the opportunity to work alongside her.”</blockquote><figcaption><b>Anastasiia Ostrozhnaia</b>Reported to me at Matter Labs (zkSync)</figcaption></figure>
+      </div>
+      <p class="more-link"><a href="https://www.linkedin.com/in/amymayernik/details/recommendations/" target="_blank" rel="noopener">Read all my recommendations on LinkedIn →</a></p>
 
       <h2>Events I've run</h2>
       <div class="hps"><a class="hp" href="/field-marketing/#zksync"><img src="images/home/zku-group.jpg" alt="zkUnconference, inside the Eiffel Tower" loading="lazy" width="720" height="720"><span>zkUnconference, inside the Eiffel Tower</span></a><a class="hp" href="/field-marketing/#fbvr"><img src="images/home/fbvr-boston-crowd.jpg" alt="Facebook VR tour, Boston" loading="lazy" width="720" height="720"><span>Facebook VR tour, Boston</span></a><a class="hp" href="/field-marketing/#eigen"><img src="images/home/trustless-agent-day.jpg" alt="Trustless Agent Day, Buenos Aires" loading="lazy" width="720" height="720"><span>Trustless Agent Day, Buenos Aires</span></a><a class="hp" href="/field-marketing/#coinbase"><img src="images/home/cb-party-lights.jpg" alt="Coinbase kickoff party, Paris" loading="lazy" width="720" height="720"><span>Coinbase kickoff party, Paris</span></a><a class="hp" href="/field-marketing/#serotonin"><img src="images/home/cdc-archway-crowd.jpg" alt="Crypto.com at UFC Fight Week" loading="lazy" width="720" height="720"><span>Crypto.com at UFC Fight Week</span></a><a class="hp" href="/field-marketing/#reign"><img src="images/home/reign-firestation.jpg" alt="Reign with a Phoenix fire station" loading="lazy" width="720" height="720"><span>Reign with a Phoenix fire station</span></a></div>
